@@ -1,0 +1,7 @@
+Comparison,Mean Rank (Cond1),Mean Rank (Cond2),Preferred,W,p-value,Bonferroni α,Significant,Cliff's δ,Effect Size
+Cross_short vs Cross_long,1.38,2.06,Cross_short,29.0,0.044312,0.0083,No,-0.142,negligible
+Cross_short vs Dwell_short,1.38,2.56,Cross_short,17.0,0.006287,0.0083,Yes,-0.275,small
+Cross_short vs Dwell_long,1.38,4.00,Cross_short,0.0,0.000031,0.0083,Yes,0.000,negligible
+Cross_long vs Dwell_short,2.06,2.56,Cross_long,38.0,0.129730,0.0083,No,-0.200,small
+Cross_long vs Dwell_long,2.06,4.00,Cross_long,0.0,0.000031,0.0083,Yes,0.000,negligible
+Dwell_short vs Dwell_long,2.56,4.00,Dwell_short,0.0,0.000031,0.0083,Yes,0.000,negligible

@@ -1,0 +1,4542 @@
+{
+    "frames": [
+        {
+            "time": 493.9760437011719,
+            "state": "Idle",
+            "headPosition": {
+                "x": 0.03769410401582718,
+                "y": 0.00562172569334507,
+                "z": 0.0900888592004776
+            },
+            "headRotation": {
+                "x": 0.06677751243114472,
+                "y": -0.010098032653331757,
+                "z": 0.015567054972052575,
+                "w": -0.9975953698158264
+            },
+            "headForward": {
+                "x": 0.02222655899822712,
+                "y": 0.13291947543621064,
+                "z": 0.9908775687217712
+            },
+            "left_eye_position": {
+                "x": 0.0031564049422740938,
+                "y": 0.006741790566593409,
+                "z": 0.09071333706378937
+            },
+            "right_eye_position": {
+                "x": 0.07223180681467056,
+                "y": 0.004501660820096731,
+                "z": 0.08946438878774643
+            },
+            "left_eye_direction": {
+                "x": 0.05436306074261665,
+                "y": 0.02480468526482582,
+                "z": 0.9982131123542786
+            },
+            "right_eye_direction": {
+                "x": 0.0002681397018022835,
+                "y": 0.026673439890146257,
+                "z": 0.9996441602706909
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 6.479472637176514,
+            "gazeSD": 0.369499146938324,
+            "headAverageAngularVelocity": 9.211750984191895,
+            "movementIndicator": 0.0,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -14.173246383666993,
+            "armedForward": {
+                "x": 0.26254862546920779,
+                "y": -0.07721231877803803,
+                "z": 0.9618245959281921
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.9692498445510864,
+                "y": 14.173139572143555
+            },
+            "offsetMag": 14.206242561340332,
+            "eyeAverageVelocity": 12.038434028625489,
+            "eyeCurrentVelocity": 6.155564308166504,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": false
+        },
+        {
+            "time": 494.017578125,
+            "state": "Gazed",
+            "headPosition": {
+                "x": 0.03729453682899475,
+                "y": 0.005800530314445496,
+                "z": 0.08975662291049957
+            },
+            "headRotation": {
+                "x": 0.06775538623332977,
+                "y": -0.009287834167480469,
+                "z": 0.014330942183732987,
+                "w": -0.9975558519363403
+            },
+            "headForward": {
+                "x": 0.020472263917326928,
+                "y": 0.1349133551120758,
+                "z": 0.9906458854675293
+            },
+            "left_eye_position": {
+                "x": 0.0027531981468200685,
+                "y": 0.006832205690443516,
+                "z": 0.09032993763685227
+            },
+            "right_eye_position": {
+                "x": 0.07183587551116944,
+                "y": 0.0047688549384474758,
+                "z": 0.08918330818414688
+            },
+            "left_eye_direction": {
+                "x": 0.03230743855237961,
+                "y": 0.030807316303253175,
+                "z": 0.9990030527114868
+            },
+            "right_eye_direction": {
+                "x": -0.021803345531225206,
+                "y": 0.03258136287331581,
+                "z": 0.999231219291687
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 6.025125980377197,
+            "gazeSD": 0.2985492944717407,
+            "headAverageAngularVelocity": 7.359014511108398,
+            "movementIndicator": 0.0,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -14.173246383666993,
+            "armedForward": {
+                "x": 0.26254862546920779,
+                "y": -0.07721231877803803,
+                "z": 0.9618245959281921
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.9692498445510864,
+                "y": 14.173139572143555
+            },
+            "offsetMag": 14.206242561340332,
+            "eyeAverageVelocity": 12.52695369720459,
+            "eyeCurrentVelocity": 31.550939559936525,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 494.0595703125,
+            "state": "Idle",
+            "headPosition": {
+                "x": 0.03684660419821739,
+                "y": 0.0057372041046619419,
+                "z": 0.0893726572394371
+            },
+            "headRotation": {
+                "x": 0.06822594255208969,
+                "y": -0.008512310683727265,
+                "z": 0.014153070747852326,
+                "w": -0.9975332617759705
+            },
+            "headForward": {
+                "x": 0.018913839012384416,
+                "y": 0.13587434589862824,
+                "z": 0.9905455112457275
+            },
+            "left_eye_position": {
+                "x": 0.0023039579391479494,
+                "y": 0.00675323698669672,
+                "z": 0.08989285677671433
+            },
+            "right_eye_position": {
+                "x": 0.07138925045728684,
+                "y": 0.004721170756965876,
+                "z": 0.08885245770215988
+            },
+            "left_eye_direction": {
+                "x": -0.04120918735861778,
+                "y": 0.048300448805093768,
+                "z": 0.997982382774353
+            },
+            "right_eye_direction": {
+                "x": -0.09499575197696686,
+                "y": 0.049788519740104678,
+                "z": 0.9942318201065064
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 6.104063034057617,
+            "gazeSD": 1.3109923601150513,
+            "headAverageAngularVelocity": 6.2056121826171879,
+            "movementIndicator": 0.0,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -14.173246383666993,
+            "armedForward": {
+                "x": 0.26254862546920779,
+                "y": -0.07721231877803803,
+                "z": 0.9618245959281921
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.9692498445510864,
+                "y": 14.173139572143555
+            },
+            "offsetMag": 14.206242561340332,
+            "eyeAverageVelocity": 21.92903709411621,
+            "eyeCurrentVelocity": 103.14288330078125,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": false
+        },
+        {
+            "time": 494.0904235839844,
+            "state": "Idle",
+            "headPosition": {
+                "x": 0.03666236996650696,
+                "y": 0.0056334491819143299,
+                "z": 0.08921141922473908
+            },
+            "headRotation": {
+                "x": 0.06747810542583466,
+                "y": -0.008409537374973297,
+                "z": 0.01377747394144535,
+                "w": -0.997590184211731
+            },
+            "headForward": {
+                "x": 0.018637899309396745,
+                "y": 0.13439926505088807,
+                "z": 0.9907519817352295
+            },
+            "left_eye_position": {
+                "x": 0.00211888924241066,
+                "y": 0.006622718647122383,
+                "z": 0.08972705155611038
+            },
+            "right_eye_position": {
+                "x": 0.07120585441589356,
+                "y": 0.004644179251044989,
+                "z": 0.08869579434394837
+            },
+            "left_eye_direction": {
+                "x": -0.042598117142915729,
+                "y": 0.04949651658535004,
+                "z": 0.9978654980659485
+            },
+            "right_eye_direction": {
+                "x": -0.09638137370347977,
+                "y": 0.05091508850455284,
+                "z": 0.994041383266449
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 6.0144124031066898,
+            "gazeSD": 1.3645943403244019,
+            "headAverageAngularVelocity": 5.4679179191589359,
+            "movementIndicator": 0.0,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -14.173246383666993,
+            "armedForward": {
+                "x": 0.26254862546920779,
+                "y": -0.07721231877803803,
+                "z": 0.9618245959281921
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.9692498445510864,
+                "y": 14.173139572143555
+            },
+            "offsetMag": 14.206242561340332,
+            "eyeAverageVelocity": 21.11995506286621,
+            "eyeCurrentVelocity": 3.3316426277160646,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": false
+        },
+        {
+            "time": 494.1201477050781,
+            "state": "Idle",
+            "headPosition": {
+                "x": 0.03650220111012459,
+                "y": 0.005599397234618664,
+                "z": 0.08912329375743866
+            },
+            "headRotation": {
+                "x": 0.06707014888525009,
+                "y": -0.008278563618659974,
+                "z": 0.013194220140576363,
+                "w": -0.9976266622543335
+            },
+            "headForward": {
+                "x": 0.01828770712018013,
+                "y": 0.13360348343849183,
+                "z": 0.9908661246299744
+            },
+            "left_eye_position": {
+                "x": 0.0019574835896492006,
+                "y": 0.006547636352479458,
+                "z": 0.08963300287723541
+            },
+            "right_eye_position": {
+                "x": 0.07104691863059998,
+                "y": 0.004651157651096582,
+                "z": 0.08861357718706131
+            },
+            "left_eye_direction": {
+                "x": -0.04363309592008591,
+                "y": 0.049645036458969119,
+                "z": 0.99781334400177
+            },
+            "right_eye_direction": {
+                "x": -0.09741374105215073,
+                "y": 0.05101520195603371,
+                "z": 0.9939356446266174
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 5.993189334869385,
+            "gazeSD": 0.9960482120513916,
+            "headAverageAngularVelocity": 4.399576663970947,
+            "movementIndicator": 0.0,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -14.173246383666993,
+            "armedForward": {
+                "x": 0.26254862546920779,
+                "y": -0.07721231877803803,
+                "z": 0.9618245959281921
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.9692498445510864,
+                "y": 14.173139572143555
+            },
+            "offsetMag": 14.206242561340332,
+            "eyeAverageVelocity": 20.527395248413087,
+            "eyeCurrentVelocity": 1.882407546043396,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": false
+        },
+        {
+            "time": 494.1489562988281,
+            "state": "Idle",
+            "headPosition": {
+                "x": 0.03641699627041817,
+                "y": 0.005724867805838585,
+                "z": 0.08901426196098328
+            },
+            "headRotation": {
+                "x": 0.06717313826084137,
+                "y": -0.007959820330142975,
+                "z": 0.01236783154308796,
+                "w": -0.9976329207420349
+            },
+            "headForward": {
+                "x": 0.017543530091643335,
+                "y": 0.13383138179779054,
+                "z": 0.9908488392829895
+            },
+            "left_eye_position": {
+                "x": 0.0018704608082771302,
+                "y": 0.006614704616367817,
+                "z": 0.08950573951005936
+            },
+            "right_eye_position": {
+                "x": 0.0709635317325592,
+                "y": 0.004835030529648066,
+                "z": 0.0885227844119072
+            },
+            "left_eye_direction": {
+                "x": -0.04562400281429291,
+                "y": 0.051975373178720477,
+                "z": 0.9976056218147278
+            },
+            "right_eye_direction": {
+                "x": -0.09939185529947281,
+                "y": 0.05327528342604637,
+                "z": 0.9936211705207825
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 5.9393391609191898,
+            "gazeSD": 0.5448228716850281,
+            "headAverageAngularVelocity": 3.9883525371551515,
+            "movementIndicator": 0.0,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -14.173246383666993,
+            "armedForward": {
+                "x": 0.26254862546920779,
+                "y": -0.07721231877803803,
+                "z": 0.9618245959281921
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.9692498445510864,
+                "y": 14.173139572143555
+            },
+            "offsetMag": 14.206242561340332,
+            "eyeAverageVelocity": 21.528764724731447,
+            "eyeCurrentVelocity": 6.064612865447998,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": false
+        },
+        {
+            "time": 494.1775207519531,
+            "state": "Idle",
+            "headPosition": {
+                "x": 0.03629234433174133,
+                "y": 0.0056486837565898899,
+                "z": 0.0889504998922348
+            },
+            "headRotation": {
+                "x": 0.06696686148643494,
+                "y": -0.007803238928318024,
+                "z": 0.012362932786345482,
+                "w": -0.9976481199264526
+            },
+            "headForward": {
+                "x": 0.017225587740540506,
+                "y": 0.1334257870912552,
+                "z": 0.9909090995788574
+            },
+            "left_eye_position": {
+                "x": 0.001745622605085373,
+                "y": 0.006537357345223427,
+                "z": 0.08943138271570206
+            },
+            "right_eye_position": {
+                "x": 0.070839062333107,
+                "y": 0.004760010167956352,
+                "z": 0.08846960961818695
+            },
+            "left_eye_direction": {
+                "x": -0.04621730372309685,
+                "y": 0.05156872794032097,
+                "z": 0.9975994229316711
+            },
+            "right_eye_direction": {
+                "x": -0.09998484700918198,
+                "y": 0.05279643088579178,
+                "z": 0.9935871958732605
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 5.948836803436279,
+            "gazeSD": 0.5340668559074402,
+            "headAverageAngularVelocity": 3.3632235527038576,
+            "movementIndicator": 0.0,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -14.173246383666993,
+            "armedForward": {
+                "x": 0.26254862546920779,
+                "y": -0.07721231877803803,
+                "z": 0.9618245959281921
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.9692498445510864,
+                "y": 14.173139572143555
+            },
+            "offsetMag": 14.206242561340332,
+            "eyeAverageVelocity": 22.6032657623291,
+            "eyeCurrentVelocity": 1.3851019144058228,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": false
+        },
+        {
+            "time": 494.2060546875,
+            "state": "Idle",
+            "headPosition": {
+                "x": 0.03617391735315323,
+                "y": 0.005537294317036867,
+                "z": 0.08887241780757904
+            },
+            "headRotation": {
+                "x": 0.06653637439012528,
+                "y": -0.007597826421260834,
+                "z": 0.011883705854415894,
+                "w": -0.9976842999458313
+            },
+            "headForward": {
+                "x": 0.016741862520575525,
+                "y": 0.13258400559425355,
+                "z": 0.9910303950309753
+            },
+            "left_eye_position": {
+                "x": 0.0016261786222457886,
+                "y": 0.006391773000359535,
+                "z": 0.08934172987937927
+            },
+            "right_eye_position": {
+                "x": 0.07072165608406067,
+                "y": 0.004682815633714199,
+                "z": 0.08840310573577881
+            },
+            "left_eye_direction": {
+                "x": -0.04621727392077446,
+                "y": 0.05156872794032097,
+                "z": 0.9975994229316711
+            },
+            "right_eye_direction": {
+                "x": -0.09998480975627899,
+                "y": 0.052796393632888797,
+                "z": 0.9935872554779053
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 5.893352508544922,
+            "gazeSD": 0.9547606110572815,
+            "headAverageAngularVelocity": 2.9827632904052736,
+            "movementIndicator": 0.0,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -14.173246383666993,
+            "armedForward": {
+                "x": 0.26254862546920779,
+                "y": -0.07721231877803803,
+                "z": 0.9618245959281921
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.9692498445510864,
+                "y": 14.173139572143555
+            },
+            "offsetMag": 14.206242561340332,
+            "eyeAverageVelocity": 23.076086044311525,
+            "eyeCurrentVelocity": 0.0,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": false
+        },
+        {
+            "time": 494.2341003417969,
+            "state": "Idle",
+            "headPosition": {
+                "x": 0.03614833205938339,
+                "y": 0.005471942014992237,
+                "z": 0.08885084092617035
+            },
+            "headRotation": {
+                "x": 0.06642530858516693,
+                "y": -0.007440991699695587,
+                "z": 0.011452442035079003,
+                "w": -0.9976980090141296
+            },
+            "headForward": {
+                "x": 0.01636919006705284,
+                "y": 0.1323743611574173,
+                "z": 0.9910646080970764
+            },
+            "left_eye_position": {
+                "x": 0.001599729061126709,
+                "y": 0.006295911967754364,
+                "z": 0.08931141346693039
+            },
+            "right_eye_position": {
+                "x": 0.07069693505764008,
+                "y": 0.00464797206223011,
+                "z": 0.08839026093482971
+            },
+            "left_eye_direction": {
+                "x": -0.03847113624215126,
+                "y": 0.048488765954971316,
+                "z": 0.9980825781822205
+            },
+            "right_eye_direction": {
+                "x": -0.09230716526508331,
+                "y": 0.04969913512468338,
+                "z": 0.9944894909858704
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 5.758745193481445,
+            "gazeSD": 1.2348275184631348,
+            "headAverageAngularVelocity": 2.544001817703247,
+            "movementIndicator": 0.0,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -14.173246383666993,
+            "armedForward": {
+                "x": 0.26254862546920779,
+                "y": -0.07721231877803803,
+                "z": 0.9618245959281921
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.9692498445510864,
+                "y": 14.173139572143555
+            },
+            "offsetMag": 14.206242561340332,
+            "eyeAverageVelocity": 25.16168785095215,
+            "eyeCurrentVelocity": 17.06048011779785,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": false
+        },
+        {
+            "time": 494.26251220703127,
+            "state": "Idle",
+            "headPosition": {
+                "x": 0.03619569540023804,
+                "y": 0.005445690825581551,
+                "z": 0.08891347795724869
+            },
+            "headRotation": {
+                "x": 0.06642816215753555,
+                "y": -0.0074366554617881779,
+                "z": 0.011326169595122338,
+                "w": -0.9976992607116699
+            },
+            "headForward": {
+                "x": 0.016343845054507257,
+                "y": 0.13238219916820527,
+                "z": 0.9910640120506287
+            },
+            "left_eye_position": {
+                "x": 0.0016468875110149384,
+                "y": 0.006260935217142105,
+                "z": 0.08937433362007141
+            },
+            "right_eye_position": {
+                "x": 0.07074449956417084,
+                "y": 0.004630446434020996,
+                "z": 0.08845262229442597
+            },
+            "left_eye_direction": {
+                "x": -0.03854221850633621,
+                "y": 0.04659603536128998,
+                "z": 0.9981699585914612
+            },
+            "right_eye_direction": {
+                "x": -0.09238144755363465,
+                "y": 0.047759294509887698,
+                "z": 0.9945776462554932
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 5.85183048248291,
+            "gazeSD": 1.0979056358337403,
+            "headAverageAngularVelocity": 2.228213310241699,
+            "movementIndicator": 0.0,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -14.173246383666993,
+            "armedForward": {
+                "x": 0.26254862546920779,
+                "y": -0.07721231877803803,
+                "z": 0.9618245959281921
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.9692498445510864,
+                "y": 14.173139572143555
+            },
+            "offsetMag": 14.206242561340332,
+            "eyeAverageVelocity": 21.594470977783204,
+            "eyeCurrentVelocity": 3.7495312690734865,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": false
+        },
+        {
+            "time": 494.2904968261719,
+            "state": "Idle",
+            "headPosition": {
+                "x": 0.03619355708360672,
+                "y": 0.005365358665585518,
+                "z": 0.08901707828044892
+            },
+            "headRotation": {
+                "x": 0.06593198329210282,
+                "y": -0.007404305040836334,
+                "z": 0.011265994980931282,
+                "w": -0.9977330565452576
+            },
+            "headForward": {
+                "x": 0.016260618343949319,
+                "y": 0.13139820098876954,
+                "z": 0.9911962747573853
+            },
+            "left_eye_position": {
+                "x": 0.0016446299850940705,
+                "y": 0.0061760772950947289,
+                "z": 0.08947638422250748
+            },
+            "right_eye_position": {
+                "x": 0.07074248790740967,
+                "y": 0.004554640501737595,
+                "z": 0.08855777978897095
+            },
+            "left_eye_direction": {
+                "x": 0.12459564208984375,
+                "y": 0.003761342028155923,
+                "z": 0.992200493812561
+            },
+            "right_eye_direction": {
+                "x": 0.0709155797958374,
+                "y": 0.00510421022772789,
+                "z": 0.9974692463874817
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 9.60355281829834,
+            "gazeSD": 2.444098949432373,
+            "headAverageAngularVelocity": 1.9108282327651978,
+            "movementIndicator": 0.0,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -14.173246383666993,
+            "armedForward": {
+                "x": 0.26254862546920779,
+                "y": -0.07721231877803803,
+                "z": 0.9618245959281921
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.9692498445510864,
+                "y": 14.173139572143555
+            },
+            "offsetMag": 14.206242561340332,
+            "eyeAverageVelocity": 46.07337188720703,
+            "eyeCurrentVelocity": 345.959228515625,
+            "gazeUnderVelocity": false,
+            "gazeUnderSD": false,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 494.3184814453125,
+            "state": "Idle",
+            "headPosition": {
+                "x": 0.03620433062314987,
+                "y": 0.005195378791540861,
+                "z": 0.08913835883140564
+            },
+            "headRotation": {
+                "x": 0.06486950814723969,
+                "y": -0.007523715496063232,
+                "z": 0.011406205594539643,
+                "w": -0.9978001713752747
+            },
+            "headForward": {
+                "x": 0.016494158655405046,
+                "y": 0.12928198277950288,
+                "z": 0.9914706945419312
+            },
+            "left_eye_position": {
+                "x": 0.0016557462513446808,
+                "y": 0.0060158115811645988,
+                "z": 0.0896061360836029
+            },
+            "right_eye_position": {
+                "x": 0.07075291872024536,
+                "y": 0.004374946001917124,
+                "z": 0.08867058902978897
+            },
+            "left_eye_direction": {
+                "x": 0.12701942026615144,
+                "y": 0.003296067239716649,
+                "z": 0.9918947815895081
+            },
+            "right_eye_direction": {
+                "x": 0.07336359471082688,
+                "y": 0.004608102608472109,
+                "z": 0.9972946047782898
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 9.613801956176758,
+            "gazeSD": 2.332090139389038,
+            "headAverageAngularVelocity": 2.105135679244995,
+            "movementIndicator": 0.0,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -14.173246383666993,
+            "armedForward": {
+                "x": 0.26254862546920779,
+                "y": -0.07721231877803803,
+                "z": 0.9618245959281921
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.9692498445510864,
+                "y": 14.173139572143555
+            },
+            "offsetMag": 14.206242561340332,
+            "eyeAverageVelocity": 46.8216552734375,
+            "eyeCurrentVelocity": 5.048280715942383,
+            "gazeUnderVelocity": false,
+            "gazeUnderSD": false,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 494.3464050292969,
+            "state": "Idle",
+            "headPosition": {
+                "x": 0.03625485301017761,
+                "y": 0.005036703776568174,
+                "z": 0.08931304514408112
+            },
+            "headRotation": {
+                "x": 0.06371840089559555,
+                "y": -0.00790376216173172,
+                "z": 0.011314941570162773,
+                "w": -0.9978724718093872
+            },
+            "headForward": {
+                "x": 0.01721583493053913,
+                "y": 0.1269868165254593,
+                "z": 0.9917550086975098
+            },
+            "left_eye_position": {
+                "x": 0.0017065294086933137,
+                "y": 0.005851973779499531,
+                "z": 0.0898083820939064
+            },
+            "right_eye_position": {
+                "x": 0.07080318033695221,
+                "y": 0.004221433773636818,
+                "z": 0.08881771564483643
+            },
+            "left_eye_direction": {
+                "x": 0.1289643794298172,
+                "y": 0.0018971203826367856,
+                "z": 0.9916474223136902
+            },
+            "right_eye_direction": {
+                "x": 0.07532809674739838,
+                "y": 0.0031945109367370607,
+                "z": 0.9971536993980408
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 9.621835708618164,
+            "gazeSD": 1.6049866676330567,
+            "headAverageAngularVelocity": 2.332279920578003,
+            "movementIndicator": 0.0,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -14.173246383666993,
+            "armedForward": {
+                "x": 0.26254862546920779,
+                "y": -0.07721231877803803,
+                "z": 0.9618245959281921
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.9692498445510864,
+                "y": 14.173139572143555
+            },
+            "offsetMag": 14.206242561340332,
+            "eyeAverageVelocity": 47.552711486816409,
+            "eyeCurrentVelocity": 4.908256530761719,
+            "gazeUnderVelocity": false,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 494.3740539550781,
+            "state": "Idle",
+            "headPosition": {
+                "x": 0.03632316738367081,
+                "y": 0.004733743146061897,
+                "z": 0.08962090313434601
+            },
+            "headRotation": {
+                "x": 0.06185382604598999,
+                "y": -0.008463971316814423,
+                "z": 0.011276806704699993,
+                "w": -0.9979856610298157
+            },
+            "headForward": {
+                "x": 0.0182888712733984,
+                "y": 0.12326756864786148,
+                "z": 0.9922049045562744
+            },
+            "left_eye_position": {
+                "x": 0.0017754100263118744,
+                "y": 0.005547847133129835,
+                "z": 0.09015656262636185
+            },
+            "right_eye_position": {
+                "x": 0.07087092101573944,
+                "y": 0.003919638693332672,
+                "z": 0.08908523619174957
+            },
+            "left_eye_direction": {
+                "x": 0.1289643943309784,
+                "y": 0.0018971262034028769,
+                "z": 0.9916474223136902
+            },
+            "right_eye_direction": {
+                "x": 0.07532814145088196,
+                "y": 0.0031945002265274526,
+                "z": 0.9971536993980408
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 9.421810150146485,
+            "gazeSD": 0.5930595397949219,
+            "headAverageAngularVelocity": 2.9209508895874025,
+            "movementIndicator": 0.0,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -14.173246383666993,
+            "armedForward": {
+                "x": 0.26254862546920779,
+                "y": -0.07721231877803803,
+                "z": 0.9618245959281921
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.9692498445510864,
+                "y": 14.173139572143555
+            },
+            "offsetMag": 14.206242561340332,
+            "eyeAverageVelocity": 47.02153015136719,
+            "eyeCurrentVelocity": 0.0,
+            "gazeUnderVelocity": false,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 494.4020080566406,
+            "state": "Idle",
+            "headPosition": {
+                "x": 0.036399200558662418,
+                "y": 0.004143204540014267,
+                "z": 0.09004946053028107
+            },
+            "headRotation": {
+                "x": 0.05811518803238869,
+                "y": -0.009045787155628205,
+                "z": 0.010838656686246395,
+                "w": -0.998210072517395
+            },
+            "headForward": {
+                "x": 0.019318973645567895,
+                "y": 0.11582624167203903,
+                "z": 0.9930815696716309
+            },
+            "left_eye_position": {
+                "x": 0.0018514841794967652,
+                "y": 0.004927401430904865,
+                "z": 0.09063006937503815
+            },
+            "right_eye_position": {
+                "x": 0.07094691693782807,
+                "y": 0.003359007416293025,
+                "z": 0.08946884423494339
+            },
+            "left_eye_direction": {
+                "x": 0.12821534276008607,
+                "y": 0.0001870463602244854,
+                "z": 0.9917463064193726
+            },
+            "right_eye_direction": {
+                "x": 0.0745692029595375,
+                "y": 0.001472171046771109,
+                "z": 0.9972147345542908
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 9.110913276672364,
+            "gazeSD": 0.5889952778816223,
+            "headAverageAngularVelocity": 4.278041839599609,
+            "movementIndicator": 0.0,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -14.173246383666993,
+            "armedForward": {
+                "x": 0.26254862546920779,
+                "y": -0.07721231877803803,
+                "z": 0.9618245959281921
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.9692498445510864,
+                "y": 14.173139572143555
+            },
+            "offsetMag": 14.206242561340332,
+            "eyeAverageVelocity": 47.43943405151367,
+            "eyeCurrentVelocity": 3.744649887084961,
+            "gazeUnderVelocity": false,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 494.4297180175781,
+            "state": "Idle",
+            "headPosition": {
+                "x": 0.03649461269378662,
+                "y": 0.00310147344134748,
+                "z": 0.09072324633598328
+            },
+            "headRotation": {
+                "x": 0.05267289653420448,
+                "y": -0.009960592724382878,
+                "z": 0.010096599347889424,
+                "w": -0.9985111951828003
+            },
+            "headForward": {
+                "x": 0.0209551602602005,
+                "y": 0.10498781502246857,
+                "z": 0.9942526817321777
+            },
+            "left_eye_position": {
+                "x": 0.0019470266997814179,
+                "y": 0.003834606846794486,
+                "z": 0.09137396514415741
+            },
+            "right_eye_position": {
+                "x": 0.07104219496250153,
+                "y": 0.0023683400359004738,
+                "z": 0.09007252752780914
+            },
+            "left_eye_direction": {
+                "x": 0.12908132374286652,
+                "y": -0.0031448248773813249,
+                "z": 0.9916290044784546
+            },
+            "right_eye_direction": {
+                "x": 0.07543981075286865,
+                "y": -0.0018844753503799439,
+                "z": 0.9971485733985901
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 8.771403312683106,
+            "gazeSD": 1.5940061807632447,
+            "headAverageAngularVelocity": 6.834325313568115,
+            "movementIndicator": 0.0,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -14.173246383666993,
+            "armedForward": {
+                "x": 0.26254862546920779,
+                "y": -0.07721231877803803,
+                "z": 0.9618245959281921
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.9692498445510864,
+                "y": 14.173139572143555
+            },
+            "offsetMag": 14.206242561340332,
+            "eyeAverageVelocity": 48.49423599243164,
+            "eyeCurrentVelocity": 7.10329008102417,
+            "gazeUnderVelocity": false,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 494.45751953125,
+            "state": "Idle",
+            "headPosition": {
+                "x": 0.036482468247413638,
+                "y": 0.002022937871515751,
+                "z": 0.09128446877002716
+            },
+            "headRotation": {
+                "x": 0.04600546136498451,
+                "y": -0.010809123516082764,
+                "z": 0.009543869644403458,
+                "w": -0.9988371729850769
+            },
+            "headForward": {
+                "x": 0.022471249103546144,
+                "y": 0.09169761091470719,
+                "z": 0.9955333471298218
+            },
+            "left_eye_position": {
+                "x": 0.0019353441894054413,
+                "y": 0.0027162448968738319,
+                "z": 0.09200040996074677
+            },
+            "right_eye_position": {
+                "x": 0.07102958858013153,
+                "y": 0.00132963084615767,
+                "z": 0.09056852757930756
+            },
+            "left_eye_direction": {
+                "x": 0.12738263607025147,
+                "y": -0.006991058588027954,
+                "z": 0.9918290376663208
+            },
+            "right_eye_direction": {
+                "x": 0.0737164318561554,
+                "y": -0.0057904538698494438,
+                "z": 0.9972624182701111
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 8.262415885925293,
+            "gazeSD": 2.2951431274414064,
+            "headAverageAngularVelocity": 9.659954071044922,
+            "movementIndicator": 0.0,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -14.173246383666993,
+            "armedForward": {
+                "x": 0.26254862546920779,
+                "y": -0.07721231877803803,
+                "z": 0.9618245959281921
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.9692498445510864,
+                "y": 14.173139572143555
+            },
+            "offsetMag": 14.206242561340332,
+            "eyeAverageVelocity": 47.48281478881836,
+            "eyeCurrentVelocity": 8.656461715698243,
+            "gazeUnderVelocity": false,
+            "gazeUnderSD": false,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 494.48541259765627,
+            "state": "Idle",
+            "headPosition": {
+                "x": 0.03656324744224548,
+                "y": 0.0009485469199717045,
+                "z": 0.09193509817123413
+            },
+            "headRotation": {
+                "x": 0.03948952257633209,
+                "y": -0.011576905846595765,
+                "z": 0.009201103821396828,
+                "w": -0.9991105794906616
+            },
+            "headForward": {
+                "x": 0.023859912529587747,
+                "y": 0.07869575917720795,
+                "z": 0.996613085269928
+            },
+            "left_eye_position": {
+                "x": 0.0020168721675872804,
+                "y": 0.0016155897174030543,
+                "z": 0.0927095040678978
+            },
+            "right_eye_position": {
+                "x": 0.07110962271690369,
+                "y": 0.00028150418074801564,
+                "z": 0.09116069227457047
+            },
+            "left_eye_direction": {
+                "x": 0.12560823559761048,
+                "y": -0.007551196031272411,
+                "z": 0.9920511841773987
+            },
+            "right_eye_direction": {
+                "x": 0.07191427052021027,
+                "y": -0.006420934107154608,
+                "z": 0.9973901510238648
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 7.652451038360596,
+            "gazeSD": 2.419435977935791,
+            "headAverageAngularVelocity": 12.500134468078614,
+            "movementIndicator": 0.0,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -14.173246383666993,
+            "armedForward": {
+                "x": 0.26254862546920779,
+                "y": -0.07721231877803803,
+                "z": 0.9618245959281921
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.9692498445510864,
+                "y": 14.173139572143555
+            },
+            "offsetMag": 14.206242561340332,
+            "eyeAverageVelocity": 47.59333038330078,
+            "eyeCurrentVelocity": 3.8192710876464845,
+            "gazeUnderVelocity": false,
+            "gazeUnderSD": false,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 494.5135498046875,
+            "state": "Gazed",
+            "headPosition": {
+                "x": 0.03663002327084541,
+                "y": 0.0002485426957719028,
+                "z": 0.09271455556154251
+            },
+            "headRotation": {
+                "x": 0.03498188778758049,
+                "y": -0.01238793134689331,
+                "z": 0.008667860180139542,
+                "w": -0.9992735981941223
+            },
+            "headForward": {
+                "x": 0.025364302098751069,
+                "y": 0.06969819962978363,
+                "z": 0.9972456097602844
+            },
+            "left_eye_position": {
+                "x": 0.0020843297243118288,
+                "y": 0.0008772105211392045,
+                "z": 0.09354926645755768
+            },
+            "right_eye_position": {
+                "x": 0.071175716817379,
+                "y": -0.00038012515869922936,
+                "z": 0.09187984466552735
+            },
+            "left_eye_direction": {
+                "x": 0.12922245264053346,
+                "y": -0.01380048505961895,
+                "z": 0.991519570350647
+            },
+            "right_eye_direction": {
+                "x": 0.07555459439754486,
+                "y": -0.012759694829583168,
+                "z": 0.9970600008964539
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 7.648038864135742,
+            "gazeSD": 0.15511347353458405,
+            "headAverageAngularVelocity": 14.584771156311036,
+            "movementIndicator": 0.0,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -14.173246383666993,
+            "armedForward": {
+                "x": 0.26254862546920779,
+                "y": -0.07721231877803803,
+                "z": 0.9618245959281921
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.9692498445510864,
+                "y": 14.173139572143555
+            },
+            "offsetMag": 14.206242561340332,
+            "eyeAverageVelocity": 6.016478061676025,
+            "eyeCurrentVelocity": 14.747689247131348,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 494.54217529296877,
+            "state": "Gazed",
+            "headPosition": {
+                "x": 0.03664347901940346,
+                "y": -0.00025568431010469794,
+                "z": 0.09342673420906067
+            },
+            "headRotation": {
+                "x": 0.03214111551642418,
+                "y": -0.013363964855670929,
+                "z": 0.008564394898712635,
+                "w": -0.999357283115387
+            },
+            "headForward": {
+                "x": 0.027261288836598398,
+                "y": 0.06401200592517853,
+                "z": 0.9975767135620117
+            },
+            "left_eye_position": {
+                "x": 0.0020994022488594057,
+                "y": 0.000365622341632843,
+                "z": 0.09433087706565857
+            },
+            "right_eye_position": {
+                "x": 0.07118755578994751,
+                "y": -0.0008769909618422389,
+                "z": 0.09252259880304337
+            },
+            "left_eye_direction": {
+                "x": 0.12922243773937226,
+                "y": -0.013800499960780144,
+                "z": 0.991519570350647
+            },
+            "right_eye_direction": {
+                "x": 0.07555458694696427,
+                "y": -0.01275969110429287,
+                "z": 0.9970600008964539
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 7.362072944641113,
+            "gazeSD": 0.1546102911233902,
+            "headAverageAngularVelocity": 15.702560424804688,
+            "movementIndicator": 0.0,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -14.173246383666993,
+            "armedForward": {
+                "x": 0.26254862546920779,
+                "y": -0.07721231877803803,
+                "z": 0.9618245959281921
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.9692498445510864,
+                "y": 14.173139572143555
+            },
+            "offsetMag": 14.206242561340332,
+            "eyeAverageVelocity": 5.367689609527588,
+            "eyeCurrentVelocity": 0.0,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 494.5690612792969,
+            "state": "Gazed",
+            "headPosition": {
+                "x": 0.03676971048116684,
+                "y": -0.0008231195970438421,
+                "z": 0.09409122169017792
+            },
+            "headRotation": {
+                "x": 0.03007598966360092,
+                "y": -0.013875894248485566,
+                "z": 0.008187948726117611,
+                "w": -0.999417781829834
+            },
+            "headForward": {
+                "x": 0.0282281506806612,
+                "y": 0.05988972634077072,
+                "z": 0.9978057742118836
+            },
+            "left_eye_position": {
+                "x": 0.0022261589765548708,
+                "y": -0.00022862653713673353,
+                "z": 0.09503278136253357
+            },
+            "right_eye_position": {
+                "x": 0.07131326198577881,
+                "y": -0.0014176126569509507,
+                "z": 0.09314965456724167
+            },
+            "left_eye_direction": {
+                "x": 0.131400004029274,
+                "y": -0.012525000609457493,
+                "z": 0.9912502765655518
+            },
+            "right_eye_direction": {
+                "x": 0.07774330675601959,
+                "y": -0.011537634767591954,
+                "z": 0.9969066381454468
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 7.23662805557251,
+            "gazeSD": 0.13553261756896974,
+            "headAverageAngularVelocity": 16.252450942993165,
+            "movementIndicator": 0.0,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -14.173246383666993,
+            "armedForward": {
+                "x": 0.26254862546920779,
+                "y": -0.07721231877803803,
+                "z": 0.9618245959281921
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.9692498445510864,
+                "y": 14.173139572143555
+            },
+            "offsetMag": 14.206242561340332,
+            "eyeAverageVelocity": 5.4300432205200199,
+            "eyeCurrentVelocity": 5.406904697418213,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 494.5968017578125,
+            "state": "Gazed",
+            "headPosition": {
+                "x": 0.036868780851364139,
+                "y": -0.0011115595698356629,
+                "z": 0.09476062655448914
+            },
+            "headRotation": {
+                "x": 0.02879398874938488,
+                "y": -0.014350704848766327,
+                "z": 0.0076804133132100109,
+                "w": -0.9994528889656067
+            },
+            "headForward": {
+                "x": 0.02912800759077072,
+                "y": 0.057336028665304187,
+                "z": 0.9979299306869507
+            },
+            "left_eye_position": {
+                "x": 0.0023255981504917146,
+                "y": -0.0005523943109437823,
+                "z": 0.09573676437139511
+            },
+            "right_eye_position": {
+                "x": 0.07141196727752686,
+                "y": -0.0016707247123122216,
+                "z": 0.09378449618816376
+            },
+            "left_eye_direction": {
+                "x": 0.13363942503929139,
+                "y": -0.004047560505568981,
+                "z": 0.9910217523574829
+            },
+            "right_eye_direction": {
+                "x": 0.07999470084905625,
+                "y": -0.0030621830374002458,
+                "z": 0.9967905879020691
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 6.960043430328369,
+            "gazeSD": 0.11728163063526154,
+            "headAverageAngularVelocity": 16.359548568725587,
+            "movementIndicator": 0.0,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -14.173246383666993,
+            "armedForward": {
+                "x": 0.26254862546920779,
+                "y": -0.07721231877803803,
+                "z": 0.9618245959281921
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.9692498445510864,
+                "y": 14.173139572143555
+            },
+            "offsetMag": 14.206242561340332,
+            "eyeAverageVelocity": 7.681575775146484,
+            "eyeCurrentVelocity": 18.097061157226564,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 494.6246032714844,
+            "state": "Gazed",
+            "headPosition": {
+                "x": 0.036899928003549579,
+                "y": -0.0013833902776241303,
+                "z": 0.0954146757721901
+            },
+            "headRotation": {
+                "x": 0.028064019978046418,
+                "y": -0.01493924856185913,
+                "z": 0.008362785913050175,
+                "w": -0.9994595050811768
+            },
+            "headForward": {
+                "x": 0.03033173456788063,
+                "y": 0.055847834795713428,
+                "z": 0.9979784488677979
+            },
+            "left_eye_position": {
+                "x": 0.0023586973547935488,
+                "y": -0.0007766616763547063,
+                "z": 0.09643054008483887
+            },
+            "right_eye_position": {
+                "x": 0.0714411586523056,
+                "y": -0.0019901187624782326,
+                "z": 0.09439881145954132
+            },
+            "left_eye_direction": {
+                "x": 0.13481053709983827,
+                "y": 0.003940260969102383,
+                "z": 0.990863561630249
+            },
+            "right_eye_direction": {
+                "x": 0.08116861432790756,
+                "y": 0.004909143317490816,
+                "z": 0.9966883063316345
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 6.700512409210205,
+            "gazeSD": 0.14639422297477723,
+            "headAverageAngularVelocity": 15.974933624267579,
+            "movementIndicator": 0.0,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -14.173246383666993,
+            "armedForward": {
+                "x": 0.26254862546920779,
+                "y": -0.07721231877803803,
+                "z": 0.9618245959281921
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.9692498445510864,
+                "y": 14.173139572143555
+            },
+            "offsetMag": 14.206242561340332,
+            "eyeAverageVelocity": 9.293209075927735,
+            "eyeCurrentVelocity": 16.626726150512697,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 494.6524963378906,
+            "state": "Gazed",
+            "headPosition": {
+                "x": 0.03694198653101921,
+                "y": -0.0015775281935930253,
+                "z": 0.09593440592288971
+            },
+            "headRotation": {
+                "x": 0.02709209732711315,
+                "y": -0.015378337353467942,
+                "z": 0.008829516358673573,
+                "w": -0.9994756579399109
+            },
+            "headForward": {
+                "x": 0.031218968331813813,
+                "y": 0.05388421565294266,
+                "z": 0.9980590343475342
+            },
+            "left_eye_position": {
+                "x": 0.0024022310972213747,
+                "y": -0.000938726938329637,
+                "z": 0.09698031097650528
+            },
+            "right_eye_position": {
+                "x": 0.07148174196481705,
+                "y": -0.002216329565271735,
+                "z": 0.09488850086927414
+            },
+            "left_eye_direction": {
+                "x": 0.13259965181350709,
+                "y": 0.006819177884608507,
+                "z": 0.9911462068557739
+            },
+            "right_eye_direction": {
+                "x": 0.07892830669879914,
+                "y": 0.007781100459396839,
+                "z": 0.9968499541282654
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 6.419701099395752,
+            "gazeSD": 0.18561938405036927,
+            "headAverageAngularVelocity": 14.766901969909668,
+            "movementIndicator": 0.0,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -14.173246383666993,
+            "armedForward": {
+                "x": 0.26254862546920779,
+                "y": -0.07721231877803803,
+                "z": 0.9618245959281921
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.9692498445510864,
+                "y": 14.173139572143555
+            },
+            "offsetMag": 14.206242561340332,
+            "eyeAverageVelocity": 9.337586402893067,
+            "eyeCurrentVelocity": 7.472108364105225,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 494.6803894042969,
+            "state": "Gazed",
+            "headPosition": {
+                "x": 0.037019435316324237,
+                "y": -0.0016959182685241104,
+                "z": 0.09650110453367233
+            },
+            "headRotation": {
+                "x": 0.02634125016629696,
+                "y": -0.015654679387807847,
+                "z": 0.008906617760658265,
+                "w": -0.9994907975196838
+            },
+            "headForward": {
+                "x": 0.031762637197971347,
+                "y": 0.05237681418657303,
+                "z": 0.9981221556663513
+            },
+            "left_eye_position": {
+                "x": 0.0024803653359413149,
+                "y": -0.0010520759969949723,
+                "z": 0.09756643325090409
+            },
+            "right_eye_position": {
+                "x": 0.07155850529670716,
+                "y": -0.0023397605400532486,
+                "z": 0.09543577581644058
+            },
+            "left_eye_direction": {
+                "x": 0.13301877677440644,
+                "y": 0.005570048000663519,
+                "z": 0.9910978674888611
+            },
+            "right_eye_direction": {
+                "x": 0.07934693247079849,
+                "y": 0.006556709762662649,
+                "z": 0.9968255162239075
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 6.407411098480225,
+            "gazeSD": 0.159972682595253,
+            "headAverageAngularVelocity": 12.563227653503418,
+            "movementIndicator": 0.0,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -14.173246383666993,
+            "armedForward": {
+                "x": 0.26254862546920779,
+                "y": -0.07721231877803803,
+                "z": 0.9618245959281921
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.9692498445510864,
+                "y": 14.173139572143555
+            },
+            "offsetMag": 14.206242561340332,
+            "eyeAverageVelocity": 8.58603286743164,
+            "eyeCurrentVelocity": 2.6536612510681154,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 494.70843505859377,
+            "state": "Gazed",
+            "headPosition": {
+                "x": 0.03708864748477936,
+                "y": -0.0020081044640392067,
+                "z": 0.09701588749885559
+            },
+            "headRotation": {
+                "x": 0.02551298402249813,
+                "y": -0.015942830592393876,
+                "z": 0.009148570708930493,
+                "w": -0.9995055198669434
+            },
+            "headForward": {
+                "x": 0.03233671188354492,
+                "y": 0.05070902779698372,
+                "z": 0.9981898069381714
+            },
+            "left_eye_position": {
+                "x": 0.0025505125522613527,
+                "y": -0.0013479250483214856,
+                "z": 0.09810122847557068
+            },
+            "right_eye_position": {
+                "x": 0.07162678241729737,
+                "y": -0.0026682838797569277,
+                "z": 0.0959305539727211
+            },
+            "left_eye_direction": {
+                "x": 0.13301874697208405,
+                "y": 0.005570032633841038,
+                "z": 0.9910978674888611
+            },
+            "right_eye_direction": {
+                "x": 0.0793469101190567,
+                "y": 0.006556704640388489,
+                "z": 0.9968255162239075
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 6.33815336227417,
+            "gazeSD": 0.13938118517398835,
+            "headAverageAngularVelocity": 9.85474681854248,
+            "movementIndicator": 0.0,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -14.173246383666993,
+            "armedForward": {
+                "x": 0.26254862546920779,
+                "y": -0.07721231877803803,
+                "z": 0.9618245959281921
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.9692498445510864,
+                "y": 14.173139572143555
+            },
+            "offsetMag": 14.206242561340332,
+            "eyeAverageVelocity": 8.102487564086914,
+            "eyeCurrentVelocity": 0.0,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 494.73626708984377,
+            "state": "Gazed",
+            "headPosition": {
+                "x": 0.03723827376961708,
+                "y": -0.0021523735485970976,
+                "z": 0.09753265976905823
+            },
+            "headRotation": {
+                "x": 0.02462140843272209,
+                "y": -0.01620420627295971,
+                "z": 0.009377388283610344,
+                "w": -0.9995216131210327
+            },
+            "headForward": {
+                "x": 0.032854676246643069,
+                "y": 0.048915352672338489,
+                "z": 0.9982624053955078
+            },
+            "left_eye_position": {
+                "x": 0.002701006829738617,
+                "y": -0.0014769126428291202,
+                "z": 0.09863624721765518
+            },
+            "right_eye_position": {
+                "x": 0.07177554070949555,
+                "y": -0.002827834337949753,
+                "z": 0.09642907232046128
+            },
+            "left_eye_direction": {
+                "x": 0.1312217116355896,
+                "y": 0.0031817592680454256,
+                "z": 0.9913479685783386
+            },
+            "right_eye_direction": {
+                "x": 0.07752887159585953,
+                "y": 0.004184965509921312,
+                "z": 0.9969813227653503
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 6.231052875518799,
+            "gazeSD": 0.16825731098651887,
+            "headAverageAngularVelocity": 7.304498672485352,
+            "movementIndicator": 0.0,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -14.173246383666993,
+            "armedForward": {
+                "x": 0.26254862546920779,
+                "y": -0.07721231877803803,
+                "z": 0.9618245959281921
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.9692498445510864,
+                "y": 14.173139572143555
+            },
+            "offsetMag": 14.206242561340332,
+            "eyeAverageVelocity": 7.0196533203125,
+            "eyeCurrentVelocity": 6.155503749847412,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 494.7637939453125,
+            "state": "Gazed",
+            "headPosition": {
+                "x": 0.03734828531742096,
+                "y": -0.002365964464843273,
+                "z": 0.09805627912282944
+            },
+            "headRotation": {
+                "x": 0.024403728544712068,
+                "y": -0.01640281081199646,
+                "z": 0.009753878228366375,
+                "w": -0.9995200634002686
+            },
+            "headForward": {
+                "x": 0.033265940845012668,
+                "y": 0.04846404865384102,
+                "z": 0.9982708096504211
+            },
+            "left_eye_position": {
+                "x": 0.002811972051858902,
+                "y": -0.0016644017305225134,
+                "z": 0.09917309135198593
+            },
+            "right_eye_position": {
+                "x": 0.07188460230827332,
+                "y": -0.0030675274319946768,
+                "z": 0.09693946689367295
+            },
+            "left_eye_direction": {
+                "x": 0.13212549686431886,
+                "y": 0.00723146041855216,
+                "z": 0.9912066459655762
+            },
+            "right_eye_direction": {
+                "x": 0.07843813300132752,
+                "y": 0.008277357555925846,
+                "z": 0.9968846440315247
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 6.153451919555664,
+            "gazeSD": 0.20939911901950837,
+            "headAverageAngularVelocity": 5.445706367492676,
+            "movementIndicator": 0.0,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -14.173246383666993,
+            "armedForward": {
+                "x": 0.26254862546920779,
+                "y": -0.07721231877803803,
+                "z": 0.9618245959281921
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.9692498445510864,
+                "y": 14.173139572143555
+            },
+            "offsetMag": 14.206242561340332,
+            "eyeAverageVelocity": 8.125608444213868,
+            "eyeCurrentVelocity": 8.623878479003907,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 494.7916564941406,
+            "state": "Armed",
+            "headPosition": {
+                "x": 0.03739563375711441,
+                "y": -0.0025177067145705225,
+                "z": 0.09847281128168106
+            },
+            "headRotation": {
+                "x": 0.023765118792653085,
+                "y": -0.016577675938606263,
+                "z": 0.009851427748799324,
+                "w": -0.9995315670967102
+            },
+            "headForward": {
+                "x": 0.03360806033015251,
+                "y": 0.04718134552240372,
+                "z": 0.9983208179473877
+            },
+            "left_eye_position": {
+                "x": 0.002859845757484436,
+                "y": -0.0018098331056535245,
+                "z": 0.09960199147462845
+            },
+            "right_eye_position": {
+                "x": 0.07193142175674439,
+                "y": -0.0032255803234875204,
+                "z": 0.09734363108873368
+            },
+            "left_eye_direction": {
+                "x": 0.13163243234157563,
+                "y": 0.0098700737580657,
+                "z": 0.9912494421005249
+            },
+            "right_eye_direction": {
+                "x": 0.07793783396482468,
+                "y": 0.010956401005387307,
+                "z": 0.9968979954719544
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 6.025874137878418,
+            "gazeSD": 0.2313126176595688,
+            "headAverageAngularVelocity": 4.3792338371276859,
+            "movementIndicator": 0.0,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -14.173246383666993,
+            "armedForward": {
+                "x": 0.03360806033015251,
+                "y": 0.04718134552240372,
+                "z": 0.9983208179473877
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.9692498445510864,
+                "y": 14.173139572143555
+            },
+            "offsetMag": 14.206242561340332,
+            "eyeAverageVelocity": 8.125286102294922,
+            "eyeCurrentVelocity": 5.499619007110596,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 494.81964111328127,
+            "state": "Armed",
+            "headPosition": {
+                "x": 0.03742063418030739,
+                "y": -0.002736899070441723,
+                "z": 0.09878100454807282
+            },
+            "headRotation": {
+                "x": 0.022556675598025323,
+                "y": -0.01672229915857315,
+                "z": 0.010038765147328377,
+                "w": -0.9995552897453308
+            },
+            "headForward": {
+                "x": 0.033882610499858859,
+                "y": 0.044757548719644549,
+                "z": 0.9984230995178223
+            },
+            "left_eye_position": {
+                "x": 0.0028854385018348696,
+                "y": -0.0020172251388430597,
+                "z": 0.09992072731256485
+            },
+            "right_eye_position": {
+                "x": 0.07195582985877991,
+                "y": -0.003456573002040386,
+                "z": 0.09764127433300019
+            },
+            "left_eye_direction": {
+                "x": 0.13463640213012696,
+                "y": 0.011918636038899422,
+                "z": 0.9908233880996704
+            },
+            "right_eye_direction": {
+                "x": 0.08096963912248612,
+                "y": 0.013051917776465416,
+                "z": 0.9966310858726502
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 6.090108871459961,
+            "gazeSD": 0.17176610231399537,
+            "headAverageAngularVelocity": 3.902205228805542,
+            "movementIndicator": 0.011190745048224926,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -0.13988231122493745,
+            "armedForward": {
+                "x": 0.03360806033015251,
+                "y": 0.04718134552240372,
+                "z": 0.9983208179473877
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.01841701753437519,
+                "y": 0.13866662979125977
+            },
+            "offsetMag": 0.13988430798053742,
+            "eyeAverageVelocity": 6.807226181030273,
+            "eyeCurrentVelocity": 7.51446008682251,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 494.84747314453127,
+            "state": "Armed",
+            "headPosition": {
+                "x": 0.03747338056564331,
+                "y": -0.0030249624978750946,
+                "z": 0.09898018836975098
+            },
+            "headRotation": {
+                "x": 0.021471448242664338,
+                "y": -0.016961317509412767,
+                "z": 0.010150779038667679,
+                "w": -0.9995740652084351
+            },
+            "headForward": {
+                "x": 0.03434408828616142,
+                "y": 0.042580265551805499,
+                "z": 0.9985025525093079
+            },
+            "left_eye_position": {
+                "x": 0.0029389001429080965,
+                "y": -0.0022984356619417669,
+                "z": 0.10013704001903534
+            },
+            "right_eye_position": {
+                "x": 0.07200786471366883,
+                "y": -0.003751489333808422,
+                "z": 0.09782333672046662
+            },
+            "left_eye_direction": {
+                "x": 0.13288289308547975,
+                "y": 0.010158021003007889,
+                "z": 0.9910796880722046
+            },
+            "right_eye_direction": {
+                "x": 0.07919758558273316,
+                "y": 0.011311509646475315,
+                "z": 0.9967947602272034
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 5.961476802825928,
+            "gazeSD": 0.08742759376764298,
+            "headAverageAngularVelocity": 3.7230300903320314,
+            "movementIndicator": 0.02137422002851963,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -0.2631871700286865,
+            "armedForward": {
+                "x": 0.03360806033015251,
+                "y": 0.04718134552240372,
+                "z": 0.9983208179473877
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.04733200743794441,
+                "y": 0.2629517614841461
+            },
+            "offsetMag": 0.2671777606010437,
+            "eyeAverageVelocity": 5.378418922424316,
+            "eyeCurrentVelocity": 5.174529552459717,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 494.87518310546877,
+            "state": "Armed",
+            "headPosition": {
+                "x": 0.0374918207526207,
+                "y": -0.003147953189909458,
+                "z": 0.09916968643665314
+            },
+            "headRotation": {
+                "x": 0.020972879603505136,
+                "y": -0.01726391911506653,
+                "z": 0.010303589515388012,
+                "w": -0.9995778799057007
+            },
+            "headForward": {
+                "x": 0.03494545817375183,
+                "y": 0.041572291404008868,
+                "z": 0.9985241889953613
+            },
+            "left_eye_position": {
+                "x": 0.0029582679271698,
+                "y": -0.002411011140793562,
+                "z": 0.10034757852554321
+            },
+            "right_eye_position": {
+                "x": 0.0720253735780716,
+                "y": -0.0038848950061947109,
+                "z": 0.09799179434776306
+            },
+            "left_eye_direction": {
+                "x": 0.1360732913017273,
+                "y": 0.011140639893710614,
+                "z": 0.9906361103057861
+            },
+            "right_eye_direction": {
+                "x": 0.08241786062717438,
+                "y": 0.012316062115132809,
+                "z": 0.9965217709541321
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 6.07053804397583,
+            "gazeSD": 0.0778462216258049,
+            "headAverageAngularVelocity": 3.4474148750305177,
+            "movementIndicator": 0.026447230949997903,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -0.32264062762260439,
+            "armedForward": {
+                "x": 0.03360806033015251,
+                "y": 0.04718134552240372,
+                "z": 0.9983208179473877
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.08302184194326401,
+                "y": 0.3199959099292755
+            },
+            "offsetMag": 0.3305903971195221,
+            "eyeAverageVelocity": 5.31276273727417,
+            "eyeCurrentVelocity": 6.958310604095459,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 494.9033508300781,
+            "state": "Armed",
+            "headPosition": {
+                "x": 0.03750031813979149,
+                "y": -0.0032776303123682739,
+                "z": 0.09934122860431671
+            },
+            "headRotation": {
+                "x": 0.02013271301984787,
+                "y": -0.017277251929044725,
+                "z": 0.01011698879301548,
+                "w": -0.9995968341827393
+            },
+            "headForward": {
+                "x": 0.03494793549180031,
+                "y": 0.03989960253238678,
+                "z": 0.9985923171043396
+            },
+            "left_eye_position": {
+                "x": 0.0029665306210517885,
+                "y": -0.002554552163928747,
+                "z": 0.10052092373371124
+            },
+            "right_eye_position": {
+                "x": 0.07203410565853119,
+                "y": -0.0040007084608078,
+                "z": 0.09816153347492218
+            },
+            "left_eye_direction": {
+                "x": 0.1360732913017273,
+                "y": 0.011140638031065464,
+                "z": 0.9906361103057861
+            },
+            "right_eye_direction": {
+                "x": 0.08241788297891617,
+                "y": 0.012316055595874787,
+                "z": 0.9965217709541321
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 6.043837547302246,
+            "gazeSD": 0.06741013377904892,
+            "headAverageAngularVelocity": 3.307133913040161,
+            "movementIndicator": 0.03396030515432358,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -0.41543006896972659,
+            "armedForward": {
+                "x": 0.03360806033015251,
+                "y": 0.04718134552240372,
+                "z": 0.9983208179473877
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.08490771800279618,
+                "y": 0.4159257113933563
+            },
+            "offsetMag": 0.4245038330554962,
+            "eyeAverageVelocity": 4.974238395690918,
+            "eyeCurrentVelocity": 0.0,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 494.93084716796877,
+            "state": "Armed",
+            "headPosition": {
+                "x": 0.03751857578754425,
+                "y": -0.0035373950377106668,
+                "z": 0.09948980063199997
+            },
+            "headRotation": {
+                "x": 0.018629347905516626,
+                "y": -0.0173474233597517,
+                "z": 0.010020111687481404,
+                "w": -0.9996258020401001
+            },
+            "headForward": {
+                "x": 0.03505520150065422,
+                "y": 0.03689710423350334,
+                "z": 0.9987040162086487
+            },
+            "left_eye_position": {
+                "x": 0.0029848292469978334,
+                "y": -0.002822695765644312,
+                "z": 0.1006755530834198
+            },
+            "right_eye_position": {
+                "x": 0.07205232232809067,
+                "y": -0.004252094309777021,
+                "z": 0.09830404818058014
+            },
+            "left_eye_direction": {
+                "x": 0.13664373755455018,
+                "y": 0.012726408429443837,
+                "z": 0.990538477897644
+            },
+            "right_eye_direction": {
+                "x": 0.08299189805984497,
+                "y": 0.013919776305556298,
+                "z": 0.9964529871940613
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 6.004071235656738,
+            "gazeSD": 0.0813823938369751,
+            "headAverageAngularVelocity": 3.63280987739563,
+            "movementIndicator": 0.047636572271585467,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -0.5875081419944763,
+            "armedForward": {
+                "x": 0.03360806033015251,
+                "y": 0.04718134552240372,
+                "z": 0.9983208179473877
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.09428487718105316,
+                "y": 0.5879452228546143
+            },
+            "offsetMag": 0.595457136631012,
+            "eyeAverageVelocity": 5.431246757507324,
+            "eyeCurrentVelocity": 3.59726881980896,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 494.95880126953127,
+            "state": "Armed",
+            "headPosition": {
+                "x": 0.03756105154752731,
+                "y": -0.003857532050460577,
+                "z": 0.09971527755260468
+            },
+            "headRotation": {
+                "x": 0.017050132155418397,
+                "y": -0.017192687839269639,
+                "z": 0.009841793216764927,
+                "w": -0.9996583461761475
+            },
+            "headForward": {
+                "x": 0.03470923379063606,
+                "y": 0.033750202506780627,
+                "z": 0.9988273978233337
+            },
+            "left_eye_position": {
+                "x": 0.0030266903340816499,
+                "y": -0.003157207742333412,
+                "z": 0.10089168697595597
+            },
+            "right_eye_position": {
+                "x": 0.07209541648626328,
+                "y": -0.004557856358587742,
+                "z": 0.09853887557983399
+            },
+            "left_eye_direction": {
+                "x": 0.13692259788513184,
+                "y": 0.0105658620595932,
+                "z": 0.9905254244804382
+            },
+            "right_eye_direction": {
+                "x": 0.08327232301235199,
+                "y": 0.011745910160243512,
+                "z": 0.996457576751709
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 6.026752948760986,
+            "gazeSD": 0.09195888042449951,
+            "headAverageAngularVelocity": 3.9694056510925295,
+            "movementIndicator": 0.061814580112695697,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": 0.7687221765518189,
+            "armedForward": {
+                "x": 0.03360806033015251,
+                "y": 0.04718134552240372,
+                "z": 0.9983208179473877
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.07765559107065201,
+                "y": 0.7687700986862183
+            },
+            "offsetMag": 0.772682249546051,
+            "eyeAverageVelocity": 5.213561534881592,
+            "eyeCurrentVelocity": 4.419412136077881,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 494.9866638183594,
+            "state": "Armed",
+            "headPosition": {
+                "x": 0.0375426709651947,
+                "y": -0.004230270627886057,
+                "z": 0.10005411505699158
+            },
+            "headRotation": {
+                "x": 0.01487182080745697,
+                "y": -0.016905352473258973,
+                "z": 0.009771647863090039,
+                "w": -0.9996987581253052
+            },
+            "headForward": {
+                "x": 0.03409116342663765,
+                "y": 0.0294042956084013,
+                "z": 0.9989860653877258
+            },
+            "left_eye_position": {
+                "x": 0.0030075274407863619,
+                "y": -0.0035376502200961115,
+                "z": 0.1012122705578804
+            },
+            "right_eye_position": {
+                "x": 0.07207781076431275,
+                "y": -0.0049228910356760029,
+                "z": 0.09889596700668335
+            },
+            "left_eye_direction": {
+                "x": 0.13757948577404023,
+                "y": 0.007562525104731321,
+                "z": 0.9904618859291077
+            },
+            "right_eye_direction": {
+                "x": 0.08393564075231552,
+                "y": 0.008716500364243985,
+                "z": 0.9964330792427063
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 6.082539081573486,
+            "gazeSD": 0.05608187988400459,
+            "headAverageAngularVelocity": 4.520652770996094,
+            "movementIndicator": 0.08157220482826233,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": 1.018947958946228,
+            "armedForward": {
+                "x": 0.03360806033015251,
+                "y": 0.04718134552240372,
+                "z": 0.9983208179473877
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.04680059850215912,
+                "y": 1.0185779333114625
+            },
+            "offsetMag": 1.0196526050567628,
+            "eyeAverageVelocity": 4.929498195648193,
+            "eyeCurrentVelocity": 6.310598850250244,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 495.01446533203127,
+            "state": "Armed",
+            "headPosition": {
+                "x": 0.03752230480313301,
+                "y": -0.005032113753259182,
+                "z": 0.10077949613332749
+            },
+            "headRotation": {
+                "x": 0.011356135830283165,
+                "y": -0.01648790016770363,
+                "z": 0.009580397047102452,
+                "w": -0.9997536540031433
+            },
+            "headForward": {
+                "x": 0.03318526968359947,
+                "y": 0.022390754893422128,
+                "z": 0.9991983771324158
+            },
+            "left_eye_position": {
+                "x": 0.002985946834087372,
+                "y": -0.004357108846306801,
+                "z": 0.10191138833761215
+            },
+            "right_eye_position": {
+                "x": 0.07205866277217865,
+                "y": -0.005707118660211563,
+                "z": 0.09964760392904282
+            },
+            "left_eye_direction": {
+                "x": 0.13184261322021485,
+                "y": 0.007696735672652721,
+                "z": 0.9912407994270325
+            },
+            "right_eye_direction": {
+                "x": 0.07814241200685501,
+                "y": 0.008830562233924866,
+                "z": 0.996903121471405
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 5.735520362854004,
+            "gazeSD": 0.05658683553338051,
+            "headAverageAngularVelocity": 5.914124488830566,
+            "movementIndicator": 0.1137223020195961,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": 1.4225780963897706,
+            "armedForward": {
+                "x": 0.03360806033015251,
+                "y": 0.04718134552240372,
+                "z": 0.9983208179473877
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.0018882746808230878,
+                "y": 1.4215275049209595
+            },
+            "offsetMag": 1.4215288162231446,
+            "eyeAverageVelocity": 5.728792667388916,
+            "eyeCurrentVelocity": 11.906630516052246,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 495.0422058105469,
+            "state": "Armed",
+            "headPosition": {
+                "x": 0.037486881017684939,
+                "y": -0.006103132385760546,
+                "z": 0.10146556049585343
+            },
+            "headRotation": {
+                "x": 0.005853976588696241,
+                "y": -0.016233494505286218,
+                "z": 0.009803184308111668,
+                "w": -0.9998030662536621
+            },
+            "headForward": {
+                "x": 0.032575372606515887,
+                "y": 0.011387367732822895,
+                "z": 0.9994044303894043
+            },
+            "left_eye_position": {
+                "x": 0.0029502548277378084,
+                "y": -0.005419071763753891,
+                "z": 0.10258348286151886
+            },
+            "right_eye_position": {
+                "x": 0.07202351093292237,
+                "y": -0.0067871930077672009,
+                "z": 0.10034763813018799
+            },
+            "left_eye_direction": {
+                "x": 0.12935948371887208,
+                "y": 0.004418836906552315,
+                "z": 0.9915879368782044
+            },
+            "right_eye_direction": {
+                "x": 0.07563771307468414,
+                "y": 0.0055193533189594749,
+                "z": 0.9971200823783875
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 5.579877853393555,
+            "gazeSD": 0.09632986783981323,
+            "headAverageAngularVelocity": 8.166160583496094,
+            "movementIndicator": 0.1642197221517563,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": 2.052902936935425,
+            "armedForward": {
+                "x": 0.03360806033015251,
+                "y": 0.04718134552240372,
+                "z": 0.9983208179473877
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": 0.020556049421429635,
+                "y": 2.0526435375213625
+            },
+            "offsetMag": 2.052746534347534,
+            "eyeAverageVelocity": 5.849401473999023,
+            "eyeCurrentVelocity": 8.497833251953125,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 495.07061767578127,
+            "state": "Armed",
+            "headPosition": {
+                "x": 0.03750349208712578,
+                "y": -0.007553086616098881,
+                "z": 0.10229995846748352
+            },
+            "headRotation": {
+                "x": -0.0021101224701851608,
+                "y": -0.016298355534672738,
+                "z": 0.010376736521720887,
+                "w": -0.999811053276062
+            },
+            "headForward": {
+                "x": 0.0325467623770237,
+                "y": -0.004557695239782333,
+                "z": 0.9994598031044006
+            },
+            "left_eye_position": {
+                "x": 0.0029677972197532655,
+                "y": -0.006838328670710325,
+                "z": 0.10342784970998764
+            },
+            "right_eye_position": {
+                "x": 0.07203918695449829,
+                "y": -0.008267845027148724,
+                "z": 0.1011720672249794
+            },
+            "left_eye_direction": {
+                "x": 0.12935946881771089,
+                "y": 0.004418834578245878,
+                "z": 0.9915879368782044
+            },
+            "right_eye_direction": {
+                "x": 0.07563768327236176,
+                "y": 0.005519349128007889,
+                "z": 0.9971200823783875
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 5.5911760330200199,
+            "gazeSD": 0.09077345579862595,
+            "headAverageAngularVelocity": 11.19762134552002,
+            "movementIndicator": 0.23728813230991364,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -2.966099262237549,
+            "armedForward": {
+                "x": 0.03360806033015251,
+                "y": 0.04718134552240372,
+                "z": 0.9983208179473877
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": 0.0015877982368692756,
+                "y": 2.9661011695861818
+            },
+            "offsetMag": 2.96610164642334,
+            "eyeAverageVelocity": 5.188801288604736,
+            "eyeCurrentVelocity": 0.0,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 495.09796142578127,
+            "state": "Armed",
+            "headPosition": {
+                "x": 0.03765033930540085,
+                "y": -0.009122025221586228,
+                "z": 0.10341712832450867
+            },
+            "headRotation": {
+                "x": -0.01161186769604683,
+                "y": -0.01663193106651306,
+                "z": 0.01079280860722065,
+                "w": -0.9997360110282898
+            },
+            "headForward": {
+                "x": 0.033004432916641238,
+                "y": -0.023576615378260614,
+                "z": 0.999177098274231
+            },
+            "left_eye_position": {
+                "x": 0.0031160153448581697,
+                "y": -0.008389540016651154,
+                "z": 0.10457514226436615
+            },
+            "right_eye_position": {
+                "x": 0.07218465954065323,
+                "y": -0.009854509495198727,
+                "z": 0.10225912183523178
+            },
+            "left_eye_direction": {
+                "x": 0.12875021994113923,
+                "y": -0.0031467839144170286,
+                "z": 0.9916720390319824
+            },
+            "right_eye_direction": {
+                "x": 0.0750252977013588,
+                "y": -0.0020752190612256529,
+                "z": 0.9971794486045837
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 5.628034591674805,
+            "gazeSD": 0.14342577755451203,
+            "headAverageAngularVelocity": 15.158477783203125,
+            "movementIndicator": 0.3244340419769287,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -4.055309772491455,
+            "armedForward": {
+                "x": 0.03360806033015251,
+                "y": 0.04718134552240372,
+                "z": 0.9983208179473877
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.04984472692012787,
+                "y": 4.055119037628174
+            },
+            "offsetMag": 4.055425643920898,
+            "eyeAverageVelocity": 6.285398960113525,
+            "eyeCurrentVelocity": 15.91634464263916,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 495.125732421875,
+            "state": "Armed",
+            "headPosition": {
+                "x": 0.03781619668006897,
+                "y": -0.011208558455109597,
+                "z": 0.10468558967113495
+            },
+            "headRotation": {
+                "x": -0.0223777424544096,
+                "y": -0.01734979823231697,
+                "z": 0.011702688410878182,
+                "w": -0.999530553817749
+            },
+            "headForward": {
+                "x": 0.034159544855356219,
+                "y": -0.04514055326581001,
+                "z": 0.9983964562416077
+            },
+            "left_eye_position": {
+                "x": 0.003284979611635208,
+                "y": -0.010426850989460945,
+                "z": 0.10590240359306336
+            },
+            "right_eye_position": {
+                "x": 0.07234741747379303,
+                "y": -0.011990266852080822,
+                "z": 0.10346878319978714
+            },
+            "left_eye_direction": {
+                "x": 0.12894867360591889,
+                "y": -0.005026927217841148,
+                "z": 0.9916385412216187
+            },
+            "right_eye_direction": {
+                "x": 0.0752262994647026,
+                "y": -0.003935270942747593,
+                "z": 0.9971587061882019
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 5.912612438201904,
+            "gazeSD": 0.16053827106952668,
+            "headAverageAngularVelocity": 19.89626693725586,
+            "movementIndicator": 0.42333248257637026,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -5.29102087020874,
+            "armedForward": {
+                "x": 0.03360806033015251,
+                "y": 0.04718134552240372,
+                "z": 0.9983208179473877
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.1517045646905899,
+                "y": 5.289481163024902
+            },
+            "offsetMag": 5.291656017303467,
+            "eyeAverageVelocity": 6.783848762512207,
+            "eyeCurrentVelocity": 3.901637554168701,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 495.15362548828127,
+            "state": "Armed",
+            "headPosition": {
+                "x": 0.03815537691116333,
+                "y": -0.013728679157793522,
+                "z": 0.10594487190246582
+            },
+            "headRotation": {
+                "x": -0.034684233367443088,
+                "y": -0.01806393638253212,
+                "z": 0.012995046563446522,
+                "w": -0.9991505742073059
+            },
+            "headForward": {
+                "x": 0.035195738077163699,
+                "y": -0.06977902352809906,
+                "z": 0.9969413876533508
+            },
+            "left_eye_position": {
+                "x": 0.003628116101026535,
+                "y": -0.01287449337542057,
+                "z": 0.10722360014915467
+            },
+            "right_eye_position": {
+                "x": 0.07268263399600983,
+                "y": -0.014582864940166474,
+                "z": 0.10466614365577698
+            },
+            "left_eye_direction": {
+                "x": 0.1315891593694687,
+                "y": -0.010277786292135716,
+                "z": 0.9912510514259338
+            },
+            "right_eye_direction": {
+                "x": 0.07789046317338944,
+                "y": -0.009165801107883454,
+                "z": 0.9969198107719421
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 6.502070426940918,
+            "gazeSD": 0.18548990786075593,
+            "headAverageAngularVelocity": 25.170331954956056,
+            "movementIndicator": 0.5365070700645447,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -6.7062177658081059,
+            "armedForward": {
+                "x": 0.03360806033015251,
+                "y": 0.04718134552240372,
+                "z": 0.9983208179473877
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.2612098753452301,
+                "y": 6.701249599456787
+            },
+            "offsetMag": 6.706338405609131,
+            "eyeAverageVelocity": 7.842564105987549,
+            "eyeCurrentVelocity": 12.098417282104493,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 495.1815185546875,
+            "state": "Armed",
+            "headPosition": {
+                "x": 0.03838062286376953,
+                "y": -0.016016725450754167,
+                "z": 0.10753156244754791
+            },
+            "headRotation": {
+                "x": -0.0466354563832283,
+                "y": -0.01903262548148632,
+                "z": 0.013950897380709648,
+                "w": -0.9986332654953003
+            },
+            "headForward": {
+                "x": 0.03671201318502426,
+                "y": -0.09367448091506958,
+                "z": 0.9949257969856262
+            },
+            "left_eye_position": {
+                "x": 0.003857627511024475,
+                "y": -0.015115068294107914,
+                "z": 0.10889032483100891
+            },
+            "right_eye_position": {
+                "x": 0.07290361821651459,
+                "y": -0.016918381676077844,
+                "z": 0.10617280006408692
+            },
+            "left_eye_direction": {
+                "x": 0.13324344158172608,
+                "y": -0.009698730893433094,
+                "z": 0.9910358786582947
+            },
+            "right_eye_direction": {
+                "x": 0.07955608516931534,
+                "y": -0.008499271236360073,
+                "z": 0.9967941641807556
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 7.339170455932617,
+            "gazeSD": 0.14855621755123139,
+            "headAverageAngularVelocity": 29.984445571899415,
+            "movementIndicator": 0.6465362310409546,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -8.079535484313965,
+            "armedForward": {
+                "x": 0.03360806033015251,
+                "y": 0.04718134552240372,
+                "z": 0.9983208179473877
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.39980241656303408,
+                "y": 8.071807861328125
+            },
+            "offsetMag": 8.081703186035157,
+            "eyeAverageVelocity": 7.74292516708374,
+            "eyeCurrentVelocity": 3.616330862045288,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 495.2093811035156,
+            "state": "Armed",
+            "headPosition": {
+                "x": 0.03861717879772186,
+                "y": -0.01837407611310482,
+                "z": 0.10940209776163101
+            },
+            "headRotation": {
+                "x": -0.05763600021600723,
+                "y": -0.01981717348098755,
+                "z": 0.014682425186038018,
+                "w": -0.9980329871177673
+            },
+            "headForward": {
+                "x": 0.03786391019821167,
+                "y": -0.11562718451023102,
+                "z": 0.9925707578659058
+            },
+            "left_eye_position": {
+                "x": 0.004097733646631241,
+                "y": -0.017440130934119226,
+                "z": 0.1108277216553688
+            },
+            "right_eye_position": {
+                "x": 0.07313662767410279,
+                "y": -0.019308021292090417,
+                "z": 0.10797647386789322
+            },
+            "left_eye_direction": {
+                "x": 0.13004285097122193,
+                "y": -0.01883944682776928,
+                "z": 0.9913293719291687
+            },
+            "right_eye_direction": {
+                "x": 0.07632069289684296,
+                "y": -0.017572365701198579,
+                "z": 0.9969284534454346
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 7.6641364097595219,
+            "gazeSD": 0.22842708230018617,
+            "headAverageAngularVelocity": 34.32509231567383,
+            "movementIndicator": 0.7478482127189636,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -9.343506813049317,
+            "armedForward": {
+                "x": 0.03360806033015251,
+                "y": 0.04718134552240372,
+                "z": 0.9983208179473877
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.5160487294197083,
+                "y": 9.333847999572754
+            },
+            "offsetMag": 9.348102569580079,
+            "eyeAverageVelocity": 9.446832656860352,
+            "eyeCurrentVelocity": 19.9306583404541,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 495.23785400390627,
+            "state": "Armed",
+            "headPosition": {
+                "x": 0.03881867974996567,
+                "y": -0.021120339632034303,
+                "z": 0.11105874180793762
+            },
+            "headRotation": {
+                "x": -0.06970586627721787,
+                "y": -0.020900532603263856,
+                "z": 0.015954455360770227,
+                "w": -0.9972209930419922
+            },
+            "headForward": {
+                "x": 0.03946066275238991,
+                "y": -0.13969121873378755,
+                "z": 0.9894084930419922
+            },
+            "left_eye_position": {
+                "x": 0.004304975271224976,
+                "y": -0.020121289417147638,
+                "z": 0.11257630586624146
+            },
+            "right_eye_position": {
+                "x": 0.07333238422870636,
+                "y": -0.022119389846920968,
+                "z": 0.10954117774963379
+            },
+            "left_eye_direction": {
+                "x": 0.13004280626773835,
+                "y": -0.018839433789253236,
+                "z": 0.9913293719291687
+            },
+            "right_eye_direction": {
+                "x": 0.07632067799568176,
+                "y": -0.017572369426488878,
+                "z": 0.9969284534454346
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 8.662360191345215,
+            "gazeSD": 0.255153626203537,
+            "headAverageAngularVelocity": 38.7845458984375,
+            "movementIndicator": 0.8592898845672607,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -10.734326362609864,
+            "armedForward": {
+                "x": 0.03360806033015251,
+                "y": 0.04718134552240372,
+                "z": 0.9983208179473877
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.67864590883255,
+                "y": 10.7196626663208
+            },
+            "offsetMag": 10.74112319946289,
+            "eyeAverageVelocity": 7.936617374420166,
+            "eyeCurrentVelocity": 0.0,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 495.2652282714844,
+            "state": "Armed",
+            "headPosition": {
+                "x": 0.03926551342010498,
+                "y": -0.023625049740076066,
+                "z": 0.11302650719881058
+            },
+            "headRotation": {
+                "x": -0.08198029547929764,
+                "y": -0.0216989666223526,
+                "z": 0.016550743952393533,
+                "w": -0.9962602257728577
+            },
+            "headForward": {
+                "x": 0.04052196443080902,
+                "y": -0.1640656739473343,
+                "z": 0.9856167435646057
+            },
+            "left_eye_position": {
+                "x": 0.0047555044293403629,
+                "y": -0.022608254104852678,
+                "z": 0.1146145835518837
+            },
+            "right_eye_position": {
+                "x": 0.0737755224108696,
+                "y": -0.024641847237944604,
+                "z": 0.11143843084573746
+            },
+            "left_eye_direction": {
+                "x": 0.1307307332754135,
+                "y": -0.016437450423836709,
+                "z": 0.9912816286087036
+            },
+            "right_eye_direction": {
+                "x": 0.07700856029987335,
+                "y": -0.015075474977493286,
+                "z": 0.9969164729118347
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 9.930343627929688,
+            "gazeSD": 0.2228894829750061,
+            "headAverageAngularVelocity": 42.913387298583987,
+            "movementIndicator": 0.9724984765052795,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -12.145380020141602,
+            "armedForward": {
+                "x": 0.03360806033015251,
+                "y": 0.04718134552240372,
+                "z": 0.9983208179473877
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.8030295372009277,
+                "y": 12.129677772521973
+            },
+            "offsetMag": 12.156230926513672,
+            "eyeAverageVelocity": 7.538407325744629,
+            "eyeCurrentVelocity": 5.2610602378845219,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 495.29290771484377,
+            "state": "Armed",
+            "headPosition": {
+                "x": 0.0394982248544693,
+                "y": -0.026124663650989534,
+                "z": 0.11531402170658112
+            },
+            "headRotation": {
+                "x": -0.09312693774700165,
+                "y": -0.022600207477808,
+                "z": 0.016871429979801179,
+                "w": -0.9952547550201416
+            },
+            "headForward": {
+                "x": 0.041843559592962268,
+                "y": -0.18613265454769135,
+                "z": 0.981633186340332
+            },
+            "left_eye_position": {
+                "x": 0.004991710186004639,
+                "y": -0.02510947734117508,
+                "z": 0.11697740852832794
+            },
+            "right_eye_position": {
+                "x": 0.07400473952293396,
+                "y": -0.027139851823449136,
+                "z": 0.11365063488483429
+            },
+            "left_eye_direction": {
+                "x": 0.1262599527835846,
+                "y": -0.015762871131300927,
+                "z": 0.9918719530105591
+            },
+            "right_eye_direction": {
+                "x": 0.07249191403388977,
+                "y": -0.014296695590019226,
+                "z": 0.9972665309906006
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 10.926362037658692,
+            "gazeSD": 0.1997571885585785,
+            "headAverageAngularVelocity": 45.55331039428711,
+            "movementIndicator": 1.0754780769348145,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -13.426294326782227,
+            "armedForward": {
+                "x": 0.03360806033015251,
+                "y": 0.04718134552240372,
+                "z": 0.9983208179473877
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -0.9353244304656982,
+                "y": 13.41089916229248
+            },
+            "offsetMag": 13.443475723266602,
+            "eyeAverageVelocity": 8.733771324157715,
+            "eyeCurrentVelocity": 9.400343894958496,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 495.3207702636719,
+            "state": "Armed",
+            "headPosition": {
+                "x": 0.03964812308549881,
+                "y": -0.029300451278686525,
+                "z": 0.11711612343788147
+            },
+            "headRotation": {
+                "x": -0.10524588823318482,
+                "y": -0.023588623851537706,
+                "z": 0.019328879192471505,
+                "w": -0.9939785599708557
+            },
+            "headForward": {
+                "x": 0.042824603617191318,
+                "y": -0.21013619005680085,
+                "z": 0.9767337441444397
+            },
+            "left_eye_position": {
+                "x": 0.005150910466909409,
+                "y": -0.028144031763076783,
+                "z": 0.11887743324041367
+            },
+            "right_eye_position": {
+                "x": 0.07414533197879791,
+                "y": -0.030456870794296266,
+                "z": 0.11535480618476868
+            },
+            "left_eye_direction": {
+                "x": 0.1286373883485794,
+                "y": -0.009460807777941227,
+                "z": 0.9916465878486633
+            },
+            "right_eye_direction": {
+                "x": 0.07488226145505905,
+                "y": -0.007932126522064209,
+                "z": 0.9971608519554138
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 12.559267044067383,
+            "gazeSD": 0.1164645105600357,
+            "headAverageAngularVelocity": 47.67178726196289,
+            "movementIndicator": 1.187964916229248,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -14.836172103881836,
+            "armedForward": {
+                "x": 0.03360806033015251,
+                "y": 0.04718134552240372,
+                "z": 0.9983208179473877
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -1.1206954717636109,
+                "y": 14.807211875915528
+            },
+            "offsetMag": 14.84956169128418,
+            "eyeAverageVelocity": 8.493175506591797,
+            "eyeCurrentVelocity": 13.858626365661621,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 495.3486022949219,
+            "state": "Armed",
+            "headPosition": {
+                "x": 0.04009582847356796,
+                "y": -0.03175286203622818,
+                "z": 0.11920322477817536
+            },
+            "headRotation": {
+                "x": -0.11719166487455368,
+                "y": -0.024345220997929574,
+                "z": 0.020416779443621637,
+                "w": -0.9926009774208069
+            },
+            "headForward": {
+                "x": 0.04354482889175415,
+                "y": -0.23364321887493134,
+                "z": 0.9713468551635742
+            },
+            "left_eye_position": {
+                "x": 0.00560411810874939,
+                "y": -0.030549246817827226,
+                "z": 0.12103898078203201
+            },
+            "right_eye_position": {
+                "x": 0.07458753883838654,
+                "y": -0.032956477254629138,
+                "z": 0.11736747622489929
+            },
+            "left_eye_direction": {
+                "x": 0.13144589960575105,
+                "y": -0.004894940182566643,
+                "z": 0.991311252117157
+            },
+            "right_eye_direction": {
+                "x": 0.0777093693614006,
+                "y": -0.003247363492846489,
+                "z": 0.9969707727432251
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 14.122905731201172,
+            "gazeSD": 0.10138526558876038,
+            "headAverageAngularVelocity": 48.772029876708987,
+            "movementIndicator": 1.2986671924591065,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -16.21811294555664,
+            "armedForward": {
+                "x": 0.03360806033015251,
+                "y": 0.04718134552240372,
+                "z": 0.9983208179473877
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -1.2606507539749146,
+                "y": 16.184316635131837
+            },
+            "offsetMag": 16.233339309692384,
+            "eyeAverageVelocity": 9.382636070251465,
+            "eyeCurrentVelocity": 11.034224510192871,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 495.3763732910156,
+            "state": "Armed",
+            "headPosition": {
+                "x": 0.040417082607746127,
+                "y": -0.03410192206501961,
+                "z": 0.12153427302837372
+            },
+            "headRotation": {
+                "x": -0.12642952799797059,
+                "y": -0.024839837104082109,
+                "z": 0.02030186355113983,
+                "w": -0.9914567470550537
+            },
+            "headForward": {
+                "x": 0.04412173852324486,
+                "y": -0.25170740485191347,
+                "z": 0.9667971134185791
+            },
+            "left_eye_position": {
+                "x": 0.005926724523305893,
+                "y": -0.03292766585946083,
+                "z": 0.12341403216123581
+            },
+            "right_eye_position": {
+                "x": 0.07490743696689606,
+                "y": -0.035276178270578387,
+                "z": 0.11965451389551163
+            },
+            "left_eye_direction": {
+                "x": 0.1269315630197525,
+                "y": -0.003841943573206663,
+                "z": 0.9919040203094482
+            },
+            "right_eye_direction": {
+                "x": 0.07315222173929215,
+                "y": -0.002065312582999468,
+                "z": 0.9973186254501343
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 15.085741996765137,
+            "gazeSD": 0.11511729657649994,
+            "headAverageAngularVelocity": 48.084232330322269,
+            "movementIndicator": 1.3841757774353028,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -17.280376434326173,
+            "armedForward": {
+                "x": 0.03360806033015251,
+                "y": 0.04718134552240372,
+                "z": 0.9983208179473877
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -1.341658592224121,
+                "y": 17.25010108947754
+            },
+            "offsetMag": 17.302196502685548,
+            "eyeAverageVelocity": 9.077467918395996,
+            "eyeCurrentVelocity": 9.662633895874024,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 495.40521240234377,
+            "state": "Armed",
+            "headPosition": {
+                "x": 0.04053187370300293,
+                "y": -0.03683977946639061,
+                "z": 0.12323528528213501
+            },
+            "headRotation": {
+                "x": -0.13572323322296143,
+                "y": -0.02528022602200508,
+                "z": 0.021590381860733033,
+                "w": -0.9901888966560364
+            },
+            "headForward": {
+                "x": 0.04420376569032669,
+                "y": -0.2698749005794525,
+                "z": 0.9618802070617676
+            },
+            "left_eye_position": {
+                "x": 0.006046775728464127,
+                "y": -0.03559919819235802,
+                "z": 0.12516812980175019
+            },
+            "right_eye_position": {
+                "x": 0.07501696795225144,
+                "y": -0.0380803607404232,
+                "z": 0.12130243331193924
+            },
+            "left_eye_direction": {
+                "x": 0.1269315928220749,
+                "y": -0.0038419836200773718,
+                "z": 0.9919040203094482
+            },
+            "right_eye_direction": {
+                "x": 0.07315221428871155,
+                "y": -0.0020652804523706438,
+                "z": 0.9973186254501343
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 16.10795783996582,
+            "gazeSD": 0.10906119644641876,
+            "headAverageAngularVelocity": 46.61011505126953,
+            "movementIndicator": 1.4705352783203126,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -18.361907958984376,
+            "armedForward": {
+                "x": 0.03360806033015251,
+                "y": 0.04718134552240372,
+                "z": 0.9983208179473877
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -1.4481143951416016,
+                "y": 18.324560165405275
+            },
+            "offsetMag": 18.381690979003908,
+            "eyeAverageVelocity": 8.588146209716797,
+            "eyeCurrentVelocity": 0.0,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 495.43524169921877,
+            "state": "Armed",
+            "headPosition": {
+                "x": 0.04085439816117287,
+                "y": -0.03875473514199257,
+                "z": 0.12525512278079987
+            },
+            "headRotation": {
+                "x": -0.14424428343772889,
+                "y": -0.025737401098012925,
+                "z": 0.022675558924674989,
+                "w": -0.9889474511146545
+            },
+            "headForward": {
+                "x": 0.044364236295223239,
+                "y": -0.2864672541618347,
+                "z": 0.9570623636245728
+            },
+            "left_eye_position": {
+                "x": 0.006374232470989227,
+                "y": -0.03746127337217331,
+                "z": 0.1272405982017517
+            },
+            "right_eye_position": {
+                "x": 0.0753345638513565,
+                "y": -0.04004819691181183,
+                "z": 0.12326964735984802
+            },
+            "left_eye_direction": {
+                "x": 0.12194215506315232,
+                "y": -0.0027334033511579038,
+                "z": 0.9925334453582764
+            },
+            "right_eye_direction": {
+                "x": 0.06811968237161637,
+                "y": -0.0009095818968489766,
+                "z": 0.9976767301559448
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 17.038253784179689,
+            "gazeSD": 0.13465796411037446,
+            "headAverageAngularVelocity": 44.80316162109375,
+            "movementIndicator": 1.5498461723327637,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -19.35408592224121,
+            "armedForward": {
+                "x": 0.03360806033015251,
+                "y": 0.04718134552240372,
+                "z": 0.9983208179473877
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -1.5536023378372193,
+                "y": 19.31068229675293
+            },
+            "offsetMag": 19.373077392578126,
+            "eyeAverageVelocity": 7.355024337768555,
+            "eyeCurrentVelocity": 9.837516784667969,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 495.45989990234377,
+            "state": "Armed",
+            "headPosition": {
+                "x": 0.04107514023780823,
+                "y": -0.04065525531768799,
+                "z": 0.1268637478351593
+            },
+            "headRotation": {
+                "x": -0.15023097395896913,
+                "y": -0.025954749435186387,
+                "z": 0.023484501987695695,
+                "w": -0.9880312085151672
+            },
+            "headForward": {
+                "x": 0.04423200711607933,
+                "y": -0.2980848550796509,
+                "z": 0.9535139799118042
+            },
+            "left_eye_position": {
+                "x": 0.006598334759473801,
+                "y": -0.039320893585681918,
+                "z": 0.12888021767139436
+            },
+            "right_eye_position": {
+                "x": 0.07555194199085236,
+                "y": -0.04198962077498436,
+                "z": 0.12484727054834366
+            },
+            "left_eye_direction": {
+                "x": 0.12425076961517334,
+                "y": 0.008413184434175492,
+                "z": 0.9922151565551758
+            },
+            "right_eye_direction": {
+                "x": 0.07044215500354767,
+                "y": 0.010348106734454632,
+                "z": 0.9974622130393982
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 18.363100051879884,
+            "gazeSD": 0.24312464892864228,
+            "headAverageAngularVelocity": 42.90347671508789,
+            "movementIndicator": 1.6055808067321778,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -20.052566528320314,
+            "armedForward": {
+                "x": 0.03360806033015251,
+                "y": 0.04718134552240372,
+                "z": 0.9983208179473877
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -1.618546962738037,
+                "y": 20.0043888092041
+            },
+            "offsetMag": 20.069759368896486,
+            "eyeAverageVelocity": 10.418707847595215,
+            "eyeCurrentVelocity": 26.450468063354493,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 495.48785400390627,
+            "state": "Armed",
+            "headPosition": {
+                "x": 0.04121576249599457,
+                "y": -0.04193484038114548,
+                "z": 0.12810839712619782
+            },
+            "headRotation": {
+                "x": -0.15588238835334779,
+                "y": -0.025861822068691255,
+                "z": 0.023897390812635423,
+                "w": -0.9871478080749512
+            },
+            "headForward": {
+                "x": 0.043608516454696658,
+                "y": -0.30899396538734438,
+                "z": 0.9500637054443359
+            },
+            "left_eye_position": {
+                "x": 0.006739974021911621,
+                "y": -0.04058287292718887,
+                "z": 0.1301305592060089
+            },
+            "right_eye_position": {
+                "x": 0.07569155097007752,
+                "y": -0.04328680410981178,
+                "z": 0.12608623504638673
+            },
+            "left_eye_direction": {
+                "x": 0.12555894255638123,
+                "y": 0.007596638519316912,
+                "z": 0.9920570850372315
+            },
+            "right_eye_direction": {
+                "x": 0.0717594102025032,
+                "y": 0.009610457345843315,
+                "z": 0.9973756670951843
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 18.977638244628908,
+            "gazeSD": 0.2735317349433899,
+            "headAverageAngularVelocity": 40.059104919433597,
+            "movementIndicator": 1.6579933166503907,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -20.709810256958009,
+            "armedForward": {
+                "x": 0.03360806033015251,
+                "y": 0.04718134552240372,
+                "z": 0.9983208179473877
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -1.637034296989441,
+                "y": 20.6601619720459
+            },
+            "offsetMag": 20.724916458129884,
+            "eyeAverageVelocity": 10.142056465148926,
+            "eyeCurrentVelocity": 3.164806604385376,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 495.51568603515627,
+            "state": "Armed",
+            "headPosition": {
+                "x": 0.041385289281606677,
+                "y": -0.04264869540929794,
+                "z": 0.1294766366481781
+            },
+            "headRotation": {
+                "x": -0.15823285281658173,
+                "y": -0.025784194469451906,
+                "z": 0.023454803973436357,
+                "w": -0.9867864847183228
+            },
+            "headForward": {
+                "x": 0.04346434772014618,
+                "y": -0.31349360942840578,
+                "z": 0.9485951066017151
+            },
+            "left_eye_position": {
+                "x": 0.0069077834486961369,
+                "y": -0.041330866515636447,
+                "z": 0.13149189949035645
+            },
+            "right_eye_position": {
+                "x": 0.07586279511451721,
+                "y": -0.04396652430295944,
+                "z": 0.12746137380599976
+            },
+            "left_eye_direction": {
+                "x": 0.12281596660614014,
+                "y": 0.009041528217494488,
+                "z": 0.9923882484436035
+            },
+            "right_eye_direction": {
+                "x": 0.0689954087138176,
+                "y": 0.011122261174023152,
+                "z": 0.9975549578666687
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 19.286577224731447,
+            "gazeSD": 0.22141161561012269,
+            "headAverageAngularVelocity": 35.40461730957031,
+            "movementIndicator": 1.6796687841415406,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -20.978010177612306,
+            "armedForward": {
+                "x": 0.03360806033015251,
+                "y": 0.04718134552240372,
+                "z": 0.9983208179473877
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -1.6248046159744263,
+                "y": 20.93289566040039
+            },
+            "offsetMag": 20.995859146118165,
+            "eyeAverageVelocity": 9.766335487365723,
+            "eyeCurrentVelocity": 6.396986961364746,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 495.54388427734377,
+            "state": "Armed",
+            "headPosition": {
+                "x": 0.04142797738313675,
+                "y": -0.04336385428905487,
+                "z": 0.13042771816253663
+            },
+            "headRotation": {
+                "x": -0.15899379551410676,
+                "y": -0.025843273848295213,
+                "z": 0.023924076929688455,
+                "w": -0.9866513013839722
+            },
+            "headForward": {
+                "x": 0.04338903725147247,
+                "y": -0.3149794340133667,
+                "z": 0.9481061697006226
+            },
+            "left_eye_position": {
+                "x": 0.006952211260795593,
+                "y": -0.04201624542474747,
+                "z": 0.13245317339897157
+            },
+            "right_eye_position": {
+                "x": 0.0759037435054779,
+                "y": -0.044711463153362277,
+                "z": 0.12840227782726289
+            },
+            "left_eye_direction": {
+                "x": 0.12275195866823197,
+                "y": -0.002663969760760665,
+                "z": 0.9924337863922119
+            },
+            "right_eye_direction": {
+                "x": 0.06893295049667359,
+                "y": -0.000594649463891983,
+                "z": 0.9976211190223694
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 18.720083236694337,
+            "gazeSD": 0.14067111909389497,
+            "headAverageAngularVelocity": 30.62108039855957,
+            "movementIndicator": 1.6868557929992676,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -21.070096969604493,
+            "armedForward": {
+                "x": 0.03360806033015251,
+                "y": 0.04718134552240372,
+                "z": 0.9983208179473877
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -1.6464184522628785,
+                "y": 21.021320343017579
+            },
+            "offsetMag": 21.085697174072267,
+            "eyeAverageVelocity": 11.025138854980469,
+            "eyeCurrentVelocity": 23.769994735717775,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 495.57269287109377,
+            "state": "Armed",
+            "headPosition": {
+                "x": 0.04151580482721329,
+                "y": -0.04360898584127426,
+                "z": 0.13114915788173676
+            },
+            "headRotation": {
+                "x": -0.15994858741760255,
+                "y": -0.025698918849229814,
+                "z": 0.024016518145799638,
+                "w": -0.9864985346794128
+            },
+            "headForward": {
+                "x": 0.043021075427532199,
+                "y": -0.3168124854564667,
+                "z": 0.9475120306015015
+            },
+            "left_eye_position": {
+                "x": 0.007039837539196014,
+                "y": -0.04225543886423111,
+                "z": 0.1331670880317688
+            },
+            "right_eye_position": {
+                "x": 0.07599177211523056,
+                "y": -0.04496253654360771,
+                "z": 0.1291312277317047
+            },
+            "left_eye_direction": {
+                "x": 0.12275192886590958,
+                "y": -0.0026640156283974649,
+                "z": 0.9924337863922119
+            },
+            "right_eye_direction": {
+                "x": 0.0689329281449318,
+                "y": -0.0005946534802205861,
+                "z": 0.9976211190223694
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 18.832210540771486,
+            "gazeSD": 0.11049214005470276,
+            "headAverageAngularVelocity": 25.358551025390626,
+            "movementIndicator": 1.6956472396850587,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -21.18163299560547,
+            "armedForward": {
+                "x": 0.03360806033015251,
+                "y": 0.04718134552240372,
+                "z": 0.9983208179473877
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -1.6347969770431519,
+                "y": 21.1324520111084
+            },
+            "offsetMag": 21.19559097290039,
+            "eyeAverageVelocity": 9.606642723083496,
+            "eyeCurrentVelocity": 0.0,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 495.5992126464844,
+            "state": "Armed",
+            "headPosition": {
+                "x": 0.04157738387584686,
+                "y": -0.043761350214481357,
+                "z": 0.1317586600780487
+            },
+            "headRotation": {
+                "x": -0.1598079949617386,
+                "y": -0.02555251494050026,
+                "z": 0.023752843961119653,
+                "w": -0.9865314960479736
+            },
+            "headForward": {
+                "x": 0.04282493516802788,
+                "y": -0.3165251314640045,
+                "z": 0.9476169347763062
+            },
+            "left_eye_position": {
+                "x": 0.007100019603967667,
+                "y": -0.04242385923862457,
+                "z": 0.13376352190971375
+            },
+            "right_eye_position": {
+                "x": 0.07605475187301636,
+                "y": -0.045098841190338138,
+                "z": 0.12975379824638368
+            },
+            "left_eye_direction": {
+                "x": 0.17270952463150025,
+                "y": -0.023812782019376756,
+                "z": 0.984684944152832
+            },
+            "right_eye_direction": {
+                "x": 0.11939892917871475,
+                "y": -0.021828914061188699,
+                "z": 0.9926063418388367
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 18.551546096801759,
+            "gazeSD": 0.7585915327072144,
+            "headAverageAngularVelocity": 19.82378387451172,
+            "movementIndicator": 1.6942033767700196,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -21.163240432739259,
+            "armedForward": {
+                "x": 0.03360806033015251,
+                "y": 0.04718134552240372,
+                "z": 0.9983208179473877
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -1.6099932193756104,
+                "y": 21.116254806518556
+            },
+            "offsetMag": 21.177541732788087,
+            "eyeAverageVelocity": 22.54807472229004,
+            "eyeCurrentVelocity": 118.4090576171875,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 495.62701416015627,
+            "state": "Armed",
+            "headPosition": {
+                "x": 0.041631922125816348,
+                "y": -0.04403049498796463,
+                "z": 0.13195693492889405
+            },
+            "headRotation": {
+                "x": -0.1600235551595688,
+                "y": -0.025583762675523759,
+                "z": 0.024002745747566224,
+                "w": -0.9864897131919861
+            },
+            "headForward": {
+                "x": 0.042794227600097659,
+                "y": -0.31695133447647097,
+                "z": 0.9474758505821228
+            },
+            "left_eye_position": {
+                "x": 0.007155504077672958,
+                "y": -0.04267675802111626,
+                "z": 0.13396696746349336
+            },
+            "right_eye_position": {
+                "x": 0.07610834389925003,
+                "y": -0.045384228229522708,
+                "z": 0.12994690239429475
+            },
+            "left_eye_direction": {
+                "x": 0.17821136116981507,
+                "y": -0.027922535315155984,
+                "z": 0.9835959672927856
+            },
+            "right_eye_direction": {
+                "x": 0.12497526407241821,
+                "y": -0.025958357378840448,
+                "z": 0.991820216178894
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 18.484418869018556,
+            "gazeSD": 0.7813004851341248,
+            "headAverageAngularVelocity": 15.549460411071778,
+            "movementIndicator": 1.69627046585083,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -21.190343856811525,
+            "armedForward": {
+                "x": 0.03360806033015251,
+                "y": 0.04718134552240372,
+                "z": 0.9983208179473877
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -1.6208691596984864,
+                "y": 21.14133644104004
+            },
+            "offsetMag": 21.203380584716798,
+            "eyeAverageVelocity": 24.44845962524414,
+            "eyeCurrentVelocity": 14.319822311401368,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 495.6549377441406,
+            "state": "Armed",
+            "headPosition": {
+                "x": 0.04175074025988579,
+                "y": -0.0441327840089798,
+                "z": 0.13222959637641908
+            },
+            "headRotation": {
+                "x": -0.16061097383499146,
+                "y": -0.025659438222646714,
+                "z": 0.024019945412874223,
+                "w": -0.9863917827606201
+            },
+            "headForward": {
+                "x": 0.04290478676557541,
+                "y": -0.31808337569236758,
+                "z": 0.9470914006233215
+            },
+            "left_eye_position": {
+                "x": 0.007274642586708069,
+                "y": -0.042779915034770969,
+                "z": 0.13424578309059144
+            },
+            "right_eye_position": {
+                "x": 0.07622683793306351,
+                "y": -0.04548564925789833,
+                "z": 0.1302134096622467
+            },
+            "left_eye_direction": {
+                "x": 0.17639125883579255,
+                "y": -0.02886199951171875,
+                "z": 0.9838969111442566
+            },
+            "right_eye_direction": {
+                "x": 0.12313171476125717,
+                "y": -0.026897897943854333,
+                "z": 0.9920257329940796
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 18.452054977416993,
+            "gazeSD": 0.548055112361908,
+            "headAverageAngularVelocity": 11.63976001739502,
+            "movementIndicator": 1.7017728090286255,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -21.258398056030275,
+            "armedForward": {
+                "x": 0.03360806033015251,
+                "y": 0.04718134552240372,
+                "z": 0.9983208179473877
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -1.6324858665466309,
+                "y": 21.209426879882814
+            },
+            "offsetMag": 21.272159576416017,
+            "eyeAverageVelocity": 23.878408432006837,
+            "eyeCurrentVelocity": 4.250674724578857,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 495.6827392578125,
+            "state": "Armed",
+            "headPosition": {
+                "x": 0.04182039946317673,
+                "y": -0.04411403089761734,
+                "z": 0.13226911425590516
+            },
+            "headRotation": {
+                "x": -0.16034673154354096,
+                "y": -0.025584470480680467,
+                "z": 0.024013008922338487,
+                "w": -0.9864369630813599
+            },
+            "headForward": {
+                "x": 0.04277411848306656,
+                "y": -0.31757259368896487,
+                "z": 0.9472687244415283
+            },
+            "left_eye_position": {
+                "x": 0.007344018667936325,
+                "y": -0.04276026412844658,
+                "z": 0.1342797577381134
+            },
+            "right_eye_position": {
+                "x": 0.07629678398370743,
+                "y": -0.0454678013920784,
+                "z": 0.1302584707736969
+            },
+            "left_eye_direction": {
+                "x": 0.17657960951328278,
+                "y": -0.024615418165922166,
+                "z": 0.9839785099029541
+            },
+            "right_eye_direction": {
+                "x": 0.12332143634557724,
+                "y": -0.022620651870965959,
+                "z": 0.992108941078186
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 18.654916763305665,
+            "gazeSD": 0.22431965172290803,
+            "headAverageAngularVelocity": 7.954312801361084,
+            "movementIndicator": 1.6992731094360352,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -21.22784996032715,
+            "armedForward": {
+                "x": 0.03360806033015251,
+                "y": 0.04718134552240372,
+                "z": 0.9983208179473877
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -1.622358798980713,
+                "y": 21.178865432739259
+            },
+            "offsetMag": 21.24091339111328,
+            "eyeAverageVelocity": 21.709199905395509,
+            "eyeCurrentVelocity": 8.772662162780762,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 495.7105712890625,
+            "state": "Armed",
+            "headPosition": {
+                "x": 0.04181438684463501,
+                "y": -0.04418490082025528,
+                "z": 0.13215893507003785
+            },
+            "headRotation": {
+                "x": -0.16030508279800416,
+                "y": -0.025671128183603288,
+                "z": 0.024508848786354066,
+                "w": -0.9864292144775391
+            },
+            "headForward": {
+                "x": 0.042787715792655948,
+                "y": -0.31751757860183718,
+                "z": 0.9472865462303162
+            },
+            "left_eye_position": {
+                "x": 0.0073399655520915989,
+                "y": -0.04279822111129761,
+                "z": 0.13418090343475343
+            },
+            "right_eye_position": {
+                "x": 0.07628880441188812,
+                "y": -0.04557157680392265,
+                "z": 0.13013698160648347
+            },
+            "left_eye_direction": {
+                "x": 0.17531919479370118,
+                "y": -0.023219680413603784,
+                "z": 0.984237790107727
+            },
+            "right_eye_direction": {
+                "x": 0.12204413115978241,
+                "y": -0.021208614110946657,
+                "z": 0.9922980666160584
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 18.69658660888672,
+            "gazeSD": 0.24236375093460084,
+            "headAverageAngularVelocity": 4.9508185386657719,
+            "movementIndicator": 1.6990327835083008,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -21.227367401123048,
+            "armedForward": {
+                "x": 0.03360806033015251,
+                "y": 0.04718134552240372,
+                "z": 0.9983208179473877
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -1.6452815532684327,
+                "y": 21.17408561706543
+            },
+            "offsetMag": 21.2379093170166,
+            "eyeAverageVelocity": 21.81037139892578,
+            "eyeCurrentVelocity": 3.8930814266204836,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        },
+        {
+            "time": 495.73895263671877,
+            "state": "Armed",
+            "headPosition": {
+                "x": 0.041785962879657748,
+                "y": -0.04417777061462402,
+                "z": 0.13192398846149445
+            },
+            "headRotation": {
+                "x": -0.1605272740125656,
+                "y": -0.025920778512954713,
+                "z": 0.024683276191353799,
+                "w": -0.9863821864128113
+            },
+            "headForward": {
+                "x": 0.04321090877056122,
+                "y": -0.317962110042572,
+                "z": 0.9471182227134705
+            },
+            "left_eye_position": {
+                "x": 0.007313031703233719,
+                "y": -0.04278244450688362,
+                "z": 0.13396519422531129
+            },
+            "right_eye_position": {
+                "x": 0.07625889778137207,
+                "y": -0.045573096722364429,
+                "z": 0.1298827826976776
+            },
+            "left_eye_direction": {
+                "x": 0.17531919479370118,
+                "y": -0.02321965992450714,
+                "z": 0.984237790107727
+            },
+            "right_eye_direction": {
+                "x": 0.1220441684126854,
+                "y": -0.02120857499539852,
+                "z": 0.9922980666160584
+            },
+            "left_eye_confidence": 0.998046875,
+            "right_eye_confidence": 0.998046875,
+            "left_eye_enabled": true,
+            "right_eye_enabled": true,
+            "targetPosition": {
+                "x": 0.25,
+                "y": 0.0,
+                "z": 2.0
+            },
+            "HeadEyeAngularOffset": 18.711090087890626,
+            "gazeSD": 0.5625258684158325,
+            "headAverageAngularVelocity": 2.3378489017486574,
+            "movementIndicator": 1.7012828588485718,
+            "triggeredGestureDirection": "Down",
+            "tiltAngle": -21.25432777404785,
+            "armedForward": {
+                "x": 0.03360806033015251,
+                "y": 0.04718134552240372,
+                "z": 0.9983208179473877
+            },
+            "GestureDirection": "Down",
+            "GestureMode": "DWELL",
+            "offset": {
+                "x": -1.6805592775344849,
+                "y": 21.199527740478517
+            },
+            "offsetMag": 21.266035079956056,
+            "eyeAverageVelocity": 20.959272384643556,
+            "eyeCurrentVelocity": 0.0,
+            "gazeUnderVelocity": true,
+            "gazeUnderSD": true,
+            "gazeOnTarget": true
+        }
+    ],
+    "GestureMode": "",
+    "targetNumber": 0
+}
